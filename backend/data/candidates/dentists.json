@@ -1,0 +1,494 @@
+[
+  {
+    "name": "Käkkirurgimottagning Helsingborg (Helsingborgs lasarett)",
+    "street_address": "Charlotte Yhlens gata 10",
+    "postal_code": "251 87",
+    "city": "Helsingborg",
+    "website": "https://vard.skane.se/helsingborgs-lasarett/",
+    "phone": "042-406 28 90",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "dentist",
+    "nomination_reason": "Region Skåne's oral and maxillofacial surgery (käkkirurgi) clinic at Helsingborg hospital, listed in the national HSA catalogue.",
+    "signals": [
+      {
+        "label": "1177 contact card, käkkirurgi, Region Skåne, HSA-ID SE162321000255-O12280",
+        "url": "https://www.1177.se/Skane/hitta-vard/kontaktkort/Kakkirurgimottagning-Helsingborg/"
+      },
+      {
+        "label": "Listed as specialisttandläkare on Vården.se",
+        "url": "https://www.varden.se/hitta/specialisttandlakare-c/helsingborg-p"
+      }
+    ],
+    "source_name": "1177",
+    "source_url": "https://www.1177.se/Skane/hitta-vard/kontaktkort/Kakkirurgimottagning-Helsingborg/"
+  },
+  {
+    "name": "Endodonti Helsingborg, Folktandvården Skåne",
+    "street_address": "Järnvägsgatan 10B",
+    "postal_code": "252 78",
+    "city": "Helsingborg",
+    "website": "https://folktandvardenskane.se/kliniker/helsingborg-specialisttandvard-endodonti/",
+    "phone": "042-406 70 20",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "dentist",
+    "nomination_reason": "Folktandvården Skåne specialist clinic for endodontics (root canal and root-end surgery) at Centrum för specialisttandvård, staffed by Socialstyrelsen-approved specialists.",
+    "signals": [
+      {
+        "label": "1177 contact card, HSA-ID SE162321000255-O21124, provider Folktandvården Skåne AB, run by Region Skåne",
+        "url": "https://www.1177.se/hitta-vard/kontaktkort/Endodonti-Helsingborg-Folktandvarden-Skane-AB/"
+      },
+      {
+        "label": "Specialist care by dentists with 3-4 years' Socialstyrelsen-approved postgraduate training (1177)",
+        "url": "https://www.1177.se/hitta-vard/kontaktkort/Endodonti-Helsingborg-Folktandvarden-Skane-AB/"
+      }
+    ],
+    "source_name": "1177",
+    "source_url": "https://www.1177.se/hitta-vard/kontaktkort/Endodonti-Helsingborg-Folktandvarden-Skane-AB/"
+  },
+  {
+    "name": "Parodontologi Helsingborg, Folktandvården Skåne",
+    "street_address": "Järnvägsgatan 10B",
+    "postal_code": "252 78",
+    "city": "Helsingborg",
+    "website": "https://folktandvardenskane.se/kliniker/helsingborg-specialisttandvard-parodontologi/",
+    "phone": "042-406 70 20",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "dentist",
+    "nomination_reason": "Folktandvården Skåne specialist clinic for periodontology at Centrum för specialisttandvård in Helsingborg.",
+    "signals": [
+      {
+        "label": "1177 contact card, HSA-ID SE162321000255-O17277, provider Folktandvården Skåne AB, run by Region Skåne",
+        "url": "https://www.1177.se/hitta-vard/kontaktkort/Parodontologi-Helsingborg-Folktandvarden-Skane-AB/"
+      },
+      {
+        "label": "Specialist care by dentists with 3-4 years' Socialstyrelsen-approved postgraduate training (1177)",
+        "url": "https://www.1177.se/hitta-vard/kontaktkort/Endodonti-Helsingborg-Folktandvarden-Skane-AB/"
+      }
+    ],
+    "source_name": "1177",
+    "source_url": "https://www.1177.se/hitta-vard/kontaktkort/Parodontologi-Helsingborg-Folktandvarden-Skane-AB/"
+  },
+  {
+    "name": "Pedodonti Helsingborg, Folktandvården Skåne",
+    "street_address": "Järnvägsgatan 10B",
+    "postal_code": "252 78",
+    "city": "Helsingborg",
+    "website": "https://folktandvardenskane.se/kliniker/helsingborg-specialisttandvard-pedodonti/",
+    "phone": "042-406 70 20",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "dentist",
+    "nomination_reason": "Folktandvården Skåne specialist clinic for paediatric dentistry at Centrum för specialisttandvård in Helsingborg.",
+    "signals": [
+      {
+        "label": "1177 contact card, HSA-ID SE162321000255-O17278, provider Folktandvården Skåne AB, run by Region Skåne",
+        "url": "https://www.1177.se/hitta-vard/kontaktkort/Pedodonti-Helsingborg-Folktandvarden-Skane-AB/"
+      },
+      {
+        "label": "Specialist care by dentists with 3-4 years' Socialstyrelsen-approved postgraduate training (1177)",
+        "url": "https://www.1177.se/hitta-vard/kontaktkort/Endodonti-Helsingborg-Folktandvarden-Skane-AB/"
+      }
+    ],
+    "source_name": "1177",
+    "source_url": "https://www.1177.se/hitta-vard/kontaktkort/Pedodonti-Helsingborg-Folktandvarden-Skane-AB/"
+  },
+  {
+    "name": "Ortodonti Helsingborg, Folktandvården Skåne",
+    "street_address": "Järnvägsgatan 10B",
+    "postal_code": "252 78",
+    "city": "Helsingborg",
+    "website": "https://folktandvardenskane.se/kliniker/helsingborg-specialisttandvard-ortodonti/",
+    "phone": "042-406 70 20",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "dentist",
+    "nomination_reason": "Folktandvården Skåne specialist orthodontics clinic in Helsingborg, listed as specialisttandläkare.",
+    "signals": [
+      {
+        "label": "Vården.se: specialisttandläkare, ortodonti; 11 Google/Facebook reviews summarised",
+        "url": "https://www.varden.se/vardgivare/41033-specialisttandlakare-ortodonti-helsingborg-folktandvarden-skane-ab"
+      },
+      {
+        "label": "Specialist care by dentists with 3-4 years' Socialstyrelsen-approved postgraduate training (1177)",
+        "url": "https://www.1177.se/hitta-vard/kontaktkort/Endodonti-Helsingborg-Folktandvarden-Skane-AB/"
+      }
+    ],
+    "source_name": "Vården.se",
+    "source_url": "https://www.varden.se/vardgivare/41033-specialisttandlakare-ortodonti-helsingborg-folktandvarden-skane-ab"
+  },
+  {
+    "name": "Center För Käkkirurgi Sverige AB, Helsingborg",
+    "street_address": "Drottninggatan 62",
+    "postal_code": "252 21",
+    "city": "Helsingborg",
+    "website": "https://www.cfks.se",
+    "phone": "010-808 56 26",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "dentist",
+    "nomination_reason": "Private oral and maxillofacial surgery (käkkirurgi) clinic working on assignment from Region Skåne, listed in the national HSA catalogue.",
+    "signals": [
+      {
+        "label": "1177 contact card, HSA-ID SE162321000255-O32757, käkkirurgi, on assignment from Region Skåne",
+        "url": "https://www.1177.se/hitta-vard/kontaktkort/Center-For-Kakkirurgi-Sverige-AB-Helsingborg/"
+      },
+      {
+        "label": "Vården.se listing (specialty from HSA catalogue)",
+        "url": "https://www.varden.se/vardgivare/61273-tandlakare-center-for-kakkirurgi-sverige-ab-helsingborg"
+      }
+    ],
+    "source_name": "1177",
+    "source_url": "https://www.1177.se/hitta-vard/kontaktkort/Center-For-Kakkirurgi-Sverige-AB-Helsingborg/"
+  },
+  {
+    "name": "Pigg & Co",
+    "street_address": "Hamntorget 5",
+    "postal_code": "252 21",
+    "city": "Helsingborg",
+    "website": "https://piggco.se",
+    "phone": "042-12 34 44",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "dentist",
+    "nomination_reason": "Orthodontics clinic with a listed specialist orthodontist, rated 5.0/5 by patients on Vården.se.",
+    "signals": [
+      {
+        "label": "Vården.se: rated 5.0/5 (5 reviews); specialist orthodontist listed",
+        "url": "https://www.varden.se/vardgivare/23425-pigg-co"
+      },
+      {
+        "label": "Listed in Vården.se specialisttandläkare list for Helsingborg (4.85/5)",
+        "url": "https://www.varden.se/hitta/specialisttandlakare-c/helsingborg-p"
+      },
+      {
+        "label": "Service: Tandreglering, specialist",
+        "url": "https://www.varden.se/behandling/23425-pigg-co/7520-tandreglering-specialist"
+      }
+    ],
+    "source_name": "Vården.se",
+    "source_url": "https://www.varden.se/vardgivare/23425-pigg-co"
+  },
+  {
+    "name": "Bernhold Ortodonti AB",
+    "street_address": "Ekslingan 10",
+    "postal_code": "254 67",
+    "city": "Helsingborg",
+    "website": "http://www.bernholdortodonti.se/",
+    "phone": "042-14 69 27",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "dentist",
+    "nomination_reason": "Private orthodontics practice working on assignment from Region Skåne, listed as specialisttandläkare, with 25 Google reviews summarised on Vården.se.",
+    "signals": [
+      {
+        "label": "1177 contact card, HSA-ID SE162321000255-O20168, on assignment from Region Skåne",
+        "url": "https://www.1177.se/hitta-vard/kontaktkort/Bernhold-Ortodonti-AB/"
+      },
+      {
+        "label": "Listed as specialisttandläkare on Vården.se",
+        "url": "https://www.varden.se/hitta/specialisttandlakare-c/helsingborg-p"
+      },
+      {
+        "label": "Vården.se (Anna Brechter Ortodonti AB, same address): 25 Google reviews",
+        "url": "https://www.varden.se/vardgivare/41584-tandlakare-anna-brechter-ortodonti-ab-helsingborg"
+      }
+    ],
+    "source_name": "1177",
+    "source_url": "https://www.1177.se/hitta-vard/kontaktkort/Bernhold-Ortodonti-AB/"
+  },
+  {
+    "name": "Helsingborg Royal Clinic Ortodonti",
+    "street_address": "Gasverksgatan 33A",
+    "postal_code": "252 68",
+    "city": "Helsingborg",
+    "website": null,
+    "phone": "076-055 55 99",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "dentist",
+    "nomination_reason": "Private orthodontics clinic working on behalf of Region Skåne, listed in the national HSA catalogue.",
+    "signals": [
+      {
+        "label": "1177 contact card, HSA-ID SE162321000255-O31994, ortodonti, on behalf of Region Skåne",
+        "url": "https://www.1177.se/hitta-vard/kontaktkort/Helsingborg-Royal-Clinic-Ortodonti-Helsingborg/"
+      }
+    ],
+    "source_name": "1177",
+    "source_url": "https://www.1177.se/hitta-vard/kontaktkort/Helsingborg-Royal-Clinic-Ortodonti-Helsingborg/"
+  },
+  {
+    "name": "Shihabi Dental",
+    "street_address": "Carlkrooksgatan 1",
+    "postal_code": null,
+    "city": "Helsingborg",
+    "website": "https://shihabidental.com",
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "dentist",
+    "nomination_reason": "Dental clinic offering general, specialist and implant dentistry with evening and weekend hours, rated 4.8/5 from 22 patient reviews on Vården.se.",
+    "signals": [
+      {
+        "label": "Vården.se: 4.8/5 from 22 patient reviews; ~150 Google text reviews summarised",
+        "url": "https://www.varden.se/vardgivare/52132-shihabi-dental"
+      },
+      {
+        "label": "Vården.se Helsingborg dentist list: 4.8, 22 reviews",
+        "url": "https://www.varden.se/hitta/tandlakare-c/helsingborg-p"
+      }
+    ],
+    "source_name": "Vården.se",
+    "source_url": "https://www.varden.se/vardgivare/52132-shihabi-dental"
+  },
+  {
+    "name": "Saga Tandvård AB",
+    "street_address": "Norra Kyrkogatan 12",
+    "postal_code": "252 23",
+    "city": "Helsingborg",
+    "website": "https://sagatand.se",
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "dentist",
+    "nomination_reason": "Dental clinic offering general dentistry plus periodontology, implant surgery, prosthodontics and oral surgery, with 33 Google/Facebook reviews summarised on Vården.se.",
+    "signals": [
+      {
+        "label": "Vården.se: listed specialties incl. periodontology, implant and oral surgery; 33 reviews summarised",
+        "url": "https://www.varden.se/vardgivare/43069-tandlakare-saga-tandvard-ab"
+      },
+      {
+        "label": "Region Skåne list of selectable dental units (2019)",
+        "url": "https://www.1177.se/globalassets/1177/regional/skane/media/dokument/lista-over-valbara-tandvardsenheter.pdf"
+      }
+    ],
+    "source_name": "Vården.se",
+    "source_url": "https://www.varden.se/vardgivare/43069-tandlakare-saga-tandvard-ab"
+  },
+  {
+    "name": "Helsingborg C, Folktandvården Skåne",
+    "street_address": "Järnvägsgatan 10B",
+    "postal_code": "252 78",
+    "city": "Helsingborg",
+    "website": "https://folktandvardenskane.se/kliniker/helsingborg-c/",
+    "phone": "042-406 70 20",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "dentist",
+    "nomination_reason": "Folktandvården general dental clinic in central Helsingborg working on behalf of Region Skåne, also running weekend and holiday emergency care since December 2023.",
+    "signals": [
+      {
+        "label": "1177 contact card, HSA-ID SE162321000255-O10748, on behalf of Region Skåne; Akut Helgjour",
+        "url": "https://www.1177.se/hitta-vard/kontaktkort/Helsingborg-C-Folktandvarden-Skane-AB/"
+      }
+    ],
+    "source_name": "1177",
+    "source_url": "https://www.1177.se/hitta-vard/kontaktkort/Helsingborg-C-Folktandvarden-Skane-AB/"
+  },
+  {
+    "name": "Helsingborg Södra Stenbocksgatan, Folktandvården Skåne",
+    "street_address": "Södra Stenbocksgatan 79",
+    "postal_code": "252 47",
+    "city": "Helsingborg",
+    "website": "https://folktandvardenskane.se/kliniker/helsingborg-sodra-stenbocksgatan/",
+    "phone": "042-406 73 00",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "dentist",
+    "nomination_reason": "Region Skåne-owned Folktandvården general dental clinic with extended weekday and Saturday hours.",
+    "signals": [
+      {
+        "label": "1177 contact card, HSA-ID SE162321000255-O10788, owned by Region Skåne",
+        "url": "https://www.1177.se/hitta-vard/kontaktkort/Helsingborg-Sodra-Stenbocksgatan-Folktandvarden-Skane-AB/"
+      }
+    ],
+    "source_name": "1177",
+    "source_url": "https://www.1177.se/hitta-vard/kontaktkort/Helsingborg-Sodra-Stenbocksgatan-Folktandvarden-Skane-AB/"
+  },
+  {
+    "name": "Helsingborg Råå, Folktandvården Skåne",
+    "street_address": "Styrmansgatan 19",
+    "postal_code": "252 70",
+    "city": "Helsingborg",
+    "website": "https://folktandvardenskane.se/kliniker/helsingborg-raa/",
+    "phone": "042-406 70 50",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "dentist",
+    "nomination_reason": "Region Skåne-owned Folktandvården general dental clinic in Råå, Helsingborg.",
+    "signals": [
+      {
+        "label": "1177 contact card, HSA-ID SE162321000255-O10718, owned by Region Skåne",
+        "url": "https://www.1177.se/hitta-vard/kontaktkort/Helsingborg-Raa-Folktandvarden-Skane-AB/"
+      }
+    ],
+    "source_name": "1177",
+    "source_url": "https://www.1177.se/hitta-vard/kontaktkort/Helsingborg-Raa-Folktandvarden-Skane-AB/"
+  },
+  {
+    "name": "Helsingborgstandläkarna",
+    "street_address": "Springpostgränden 3B",
+    "postal_code": "252 20",
+    "city": "Helsingborg",
+    "website": "https://helsingborgtandlakarna.se/",
+    "phone": "042-13 09 09",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "dentist",
+    "nomination_reason": "Private two-team general dental clinic working on behalf of Region Skåne, listed in the national HSA catalogue.",
+    "signals": [
+      {
+        "label": "1177 contact card, private, on behalf of Region Skåne",
+        "url": "https://www.1177.se/hitta-vard/kontaktkort/Helsingborgstandlakarna-Helsingborg/"
+      },
+      {
+        "label": "Region Skåne list of selectable dental units (2019)",
+        "url": "https://www.1177.se/globalassets/1177/regional/skane/media/dokument/lista-over-valbara-tandvardsenheter.pdf"
+      }
+    ],
+    "source_name": "1177",
+    "source_url": "https://www.1177.se/hitta-vard/kontaktkort/Helsingborgstandlakarna-Helsingborg/"
+  },
+  {
+    "name": "Troell Tandvårdsteam",
+    "street_address": "Stortorget 13",
+    "postal_code": "252 20",
+    "city": "Helsingborg",
+    "website": "https://www.ptj.se/troell-tandvardsteam",
+    "phone": "042-13 55 91",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "dentist",
+    "nomination_reason": "Private clinic offering general dentistry, implants, aligner orthodontics and hygienist care on assignment from Region Skåne.",
+    "signals": [
+      {
+        "label": "1177 contact card, HSA-ID SE165560772419-14QK, on assignment from Region Skåne",
+        "url": "https://www.1177.se/hitta-vard/kontaktkort/Troell-Tandvardsteam-Helsingborg/"
+      },
+      {
+        "label": "Vården.se Helsingborg dentist list: 5.0 (1 review)",
+        "url": "https://www.varden.se/hitta/tandlakare-c/helsingborg-p"
+      }
+    ],
+    "source_name": "1177",
+    "source_url": "https://www.1177.se/hitta-vard/kontaktkort/Troell-Tandvardsteam-Helsingborg/"
+  },
+  {
+    "name": "Tandläkargruppen Helsingborg",
+    "street_address": "Södra Kyrkogatan 1",
+    "postal_code": "252 23",
+    "city": "Helsingborg",
+    "website": "https://www.ptj.se/tandlakargruppen-helsingborg/",
+    "phone": "042-21 12 13",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "dentist",
+    "nomination_reason": "Private family dental clinic offering implants, orthodontics and emergency care on assignment from Helsingborg municipality and Region Skåne.",
+    "signals": [
+      {
+        "label": "1177 contact card, HSA-ID SE165560772419-18VC, on assignment from Region Skåne and Helsingborg municipality",
+        "url": "https://www.1177.se/hitta-vard/kontaktkort/Tandlakargruppen-Helsingborg-Jenny-Rosenkvist-Helsingborg/"
+      },
+      {
+        "label": "Region Skåne list of selectable dental units (2019)",
+        "url": "https://www.1177.se/globalassets/1177/regional/skane/media/dokument/lista-over-valbara-tandvardsenheter.pdf"
+      }
+    ],
+    "source_name": "1177",
+    "source_url": "https://www.1177.se/hitta-vard/kontaktkort/Tandlakargruppen-Helsingborg-Jenny-Rosenkvist-Helsingborg/"
+  },
+  {
+    "name": "S:t Jörgen-Tandläkarna",
+    "street_address": "Drottninggatan 62",
+    "postal_code": "252 21",
+    "city": "Helsingborg",
+    "website": "http://www.stjorgentandlakarna.se",
+    "phone": "042-14 07 08",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "dentist",
+    "nomination_reason": "Private clinic offering family, aesthetic and implant dentistry plus aligner orthodontics on assignment from Region Skåne.",
+    "signals": [
+      {
+        "label": "1177 contact card, HSA-ID SE165560772419-1117, on assignment from Region Skåne",
+        "url": "https://www.1177.se/hitta-vard/kontaktkort/St-Jorgen-Tandlakarna-Helsingborg/"
+      },
+      {
+        "label": "Region Skåne list of selectable dental units (2019)",
+        "url": "https://www.1177.se/globalassets/1177/regional/skane/media/dokument/lista-over-valbara-tandvardsenheter.pdf"
+      }
+    ],
+    "source_name": "1177",
+    "source_url": "https://www.1177.se/hitta-vard/kontaktkort/St-Jorgen-Tandlakarna-Helsingborg/"
+  },
+  {
+    "name": "Tågaborgstandläkarna",
+    "street_address": "Tågagatan 46",
+    "postal_code": "254 39",
+    "city": "Helsingborg",
+    "website": "https://www.ptj.se/tagaborgstandlakarna/",
+    "phone": "042-21 03 37",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "dentist",
+    "nomination_reason": "Private general and implant dentistry clinic in Tågaborg with a Region Skåne agreement for child and youth dental care.",
+    "signals": [
+      {
+        "label": "1177 contact card, HSA-ID SE165560772419-1112, Region Skåne agreement",
+        "url": "https://www.1177.se/hitta-vard/kontaktkort/Tagaborgstandlakarna-Malin-Stahl-Helsingborg/"
+      },
+      {
+        "label": "Region Skåne list of selectable dental units (2019)",
+        "url": "https://www.1177.se/globalassets/1177/regional/skane/media/dokument/lista-over-valbara-tandvardsenheter.pdf"
+      }
+    ],
+    "source_name": "1177",
+    "source_url": "https://www.1177.se/hitta-vard/kontaktkort/Tagaborgstandlakarna-Malin-Stahl-Helsingborg/"
+  },
+  {
+    "name": "Söder Tandvård",
+    "street_address": "Gasverksgatan 13",
+    "postal_code": "252 25",
+    "city": "Helsingborg",
+    "website": "https://sodertandvard.se",
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "dentist",
+    "nomination_reason": "Dental clinic opened in 2022 offering general, implant and cosmetic dentistry, rated 5.0/5 from 9 patient reviews on Vården.se.",
+    "signals": [
+      {
+        "label": "Vården.se: 5.0/5 from 9 patient reviews",
+        "url": "https://www.varden.se/vardgivare/56990-soder-tandvard"
+      },
+      {
+        "label": "Vården.se Helsingborg dentist list",
+        "url": "https://www.varden.se/hitta/tandlakare-c/helsingborg-p"
+      }
+    ],
+    "source_name": "Vården.se",
+    "source_url": "https://www.varden.se/vardgivare/56990-soder-tandvard"
+  }
+]

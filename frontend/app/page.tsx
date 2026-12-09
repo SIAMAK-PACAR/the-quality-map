@@ -2,6 +2,9 @@
 import dynamic from "next/dynamic";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { LocateFixed, Search } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import { BestListsGrid } from "@/components/best/BestLists";
 import { PlaceCard } from "@/components/PlaceCard";
 import { Button, Input, Notice, Select, Skeleton } from "@/components/ui/primitives";
 import { api, ApiError } from "@/lib/api";
@@ -47,11 +50,27 @@ export default function Home() {
   const filtersEmpty = !submitted.q && !submitted.category && !submitted.minTier && !me;
 
   return <div>
-    <section className="container pb-8 pt-12 md:pt-16">
+    <section className="container pb-10 pt-12 md:pt-16" aria-labelledby="best-heading">
       <p className="eyebrow">Helsingborg · Skåne</p>
       <h1 className="mt-3 max-w-3xl font-serif text-4xl font-semibold leading-[1.08] tracking-tight md:text-6xl">{t("home.title")}</h1>
       <p className="mt-4 max-w-2xl text-lg text-ink-soft">{t("home.lead")}</p>
-      <form className="mt-8 grid gap-3 rounded-lg border border-line bg-surface p-3 shadow-card md:grid-cols-[1fr_220px_180px_auto_auto]"
+      <div className="mt-12 flex flex-wrap items-end justify-between gap-x-6 gap-y-2 border-t border-line pt-8">
+        <div className="max-w-2xl">
+          <h2 id="best-heading" className="font-serif text-3xl font-semibold tracking-tight md:text-4xl">{t("best.title")}</h2>
+          <p className="mt-2 text-ink-soft">{t("best.lead")}</p>
+        </div>
+        <Link href="/methodology" className="inline-flex items-center gap-1 text-sm font-medium underline underline-offset-4 hover:text-accent">
+          {t("best.howTitle")}<ArrowRight aria-hidden className="h-3.5 w-3.5" /></Link>
+      </div>
+      <BestListsGrid className="mt-6" />
+    </section>
+
+    <section className="container pb-8 pt-6" aria-labelledby="explore-heading">
+      <div className="border-t border-line pt-8">
+        <h2 id="explore-heading" className="font-serif text-2xl font-semibold tracking-tight md:text-3xl">{t("best.exploreAll")}</h2>
+        <p className="mt-1.5 max-w-2xl text-ink-soft">{t("best.exploreLead")}</p>
+      </div>
+      <form className="mt-6 grid gap-3 rounded-lg border border-line bg-surface p-3 shadow-card md:grid-cols-[1fr_220px_180px_auto_auto]"
         onSubmit={(e) => { e.preventDefault(); setSubmitted({ q, category, minTier }); }} role="search">
         <label className="sr-only" htmlFor="q">{t("search.placeholder")}</label>
         <Input id="q" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t("search.placeholder")} maxLength={200} />

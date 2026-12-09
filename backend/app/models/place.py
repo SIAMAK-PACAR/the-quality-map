@@ -1,7 +1,7 @@
 import uuid
 
 from geoalchemy2 import Geography
-from sqlalchemy import Boolean, ForeignKey, String, Text
+from sqlalchemy import Boolean, ForeignKey, String, Text, UniqueConstraint
 from sqlalchemy.dialects.postgresql import JSONB, UUID
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
@@ -11,6 +11,7 @@ from app.models.provenance import Provenance
 
 class Place(UUIDPk, Timestamps, Provenance, Base):
     __tablename__ = "place"
+    __table_args__ = (UniqueConstraint("feedback_token", name="uq_place_feedback_token"),)
 
     name: Mapped[str] = mapped_column(String(300), index=True)
     slug: Mapped[str] = mapped_column(String(320), unique=True)
@@ -19,6 +20,7 @@ class Place(UUIDPk, Timestamps, Provenance, Base):
     )
     # finer business type shown as the map icon, e.g. cafe, car_wash, hairdresser
     subtype: Mapped[str | None] = mapped_column(String(40), index=True)
+    feedback_token: Mapped[str | None] = mapped_column(String(32))  # in-store QR link
     org_number: Mapped[str | None] = mapped_column(String(32), index=True)  # e.g. Swedish org.nr
     external_ref: Mapped[str | None] = mapped_column(String(100), unique=True)  # e.g. "osm:node/123"
     country_code: Mapped[str] = mapped_column(String(2), default="SE", index=True)

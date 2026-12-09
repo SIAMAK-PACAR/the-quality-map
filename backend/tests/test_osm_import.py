@@ -39,3 +39,18 @@ def test_subtype_and_car_wash():
     cafe = parse_element({"type": "node", "id": 2, "lat": 56.05, "lon": 12.7,
                           "tags": {"amenity": "cafe", "name": "Fika"}})
     assert cafe["category"] == "restaurants" and cafe["subtype"] == "cafe"
+
+
+def test_geocode_one_parses_and_handles_empty():
+    import httpx
+
+    from app.services.geocode import geocode_one
+
+    def handler(req):
+        if "Nowhere" in str(req.url):
+            return httpx.Response(200, json=[])
+        assert req.headers["user-agent"]
+        return httpx.Response(200, json=[{"lat": "56.0465", "lon": "12.6945"}])
+    c = httpx.Client(transport=httpx.MockTransport(handler), headers={"User-Agent": "test"})
+    assert geocode_one(c, "Bruksgatan 18", None, "Helsingborg") == (56.0465, 12.6945)
+    assert geocode_one(c, "Nowhere 1", None, "Helsingborg") is None

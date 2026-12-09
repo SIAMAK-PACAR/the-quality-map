@@ -21,6 +21,7 @@ CATEGORIES = {
     "beauty": {"sv": "Frisörer & skönhet", "en": "Barbers & beauty"},
     "restaurants": {"sv": "Restauranger & kaféer", "en": "Restaurants & cafés"},
     "hotels": {"sv": "Hotell & boende", "en": "Hotels & accommodation"},
+    "dental": {"sv": "Tandvård", "en": "Dental care"},
 }
 
 
@@ -70,6 +71,12 @@ def main() -> None:
         added = import_places(db, cats, path) if path.exists() else 0
         db.commit()
         print(f"seed: {len(cats)} categories, {added} new places")
+        from app.services.candidate_import import import_candidates
+        try:
+            print("candidates:", import_candidates(db))
+        except Exception as exc:  # never block startup
+            db.rollback()
+            print("candidate import failed:", exc)
         if os.getenv("QM_IMPORT_OSM_ON_START") == "1":
             from app.services.osm_import import import_osm
             try:

@@ -2,15 +2,17 @@
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { use, useCallback, useEffect, useState } from "react";
-import { ExternalLink, Globe, Navigation, Phone, Plus, Check, Star } from "lucide-react";
+import { Award, ExternalLink, Globe, Navigation, Phone, Plus, Check, Star } from "lucide-react";
 import { ConfidenceMeter, ScoreBadge, StatusBadge, TierBadge, TIER_STYLE } from "@/components/quality";
-import { Button, Card, Input, Label, Notice, Skeleton, Textarea } from "@/components/ui/primitives";
+import { ReviewForm } from "@/components/ReviewForm";
+import { Button, Card, Input, Notice, Skeleton } from "@/components/ui/primitives";
 import { api, ApiError } from "@/lib/api";
 import { useAuth } from "@/lib/auth";
 import { useCompare } from "@/lib/compare";
 import { useI18n } from "@/lib/i18n/context";
 import type { MsgKey } from "@/lib/i18n/dict";
-import type { Category, PassportItem, PlaceDetail, Review, ScoreHistoryEntry } from "@/lib/types";
+import { listKeysForPlace } from "@/lib/map/icons";
+import type { Category, I18nText, PassportItem, PlaceDetail, Review, ScoreHistoryEntry } from "@/lib/types";
 import { DIMENSIONS } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
@@ -68,6 +70,7 @@ export default function PlacePage({ params }: { params: Promise<{ id: string }> 
           <StatusBadge status={place.identity_verified ? "independently_verified" : "unverified"} />
           <span className="text-xs text-ink-muted">{place.identity_verified ? t("place.identityVerified") : t("place.identityNotVerified")}</span>
         </div>
+        <SelectedIn place={place} />
       </div>
       <div className="flex flex-wrap gap-2">
         {place.phone && <a href={`tel:${place.phone.replace(/\s/g, "")}`} className="pressable inline-flex h-11 items-center gap-2 rounded-md border border-line-strong bg-surface px-4 text-sm font-medium hover:bg-paper-2"><Phone className="h-4 w-4" aria-hidden />{t("place.call")}</a>}
@@ -131,7 +134,7 @@ export default function PlacePage({ params }: { params: Promise<{ id: string }> 
               <p className="mt-2 whitespace-pre-line">{r.body}</p>
               {r.business_response && <div className="mt-3 rounded-md bg-paper-2 p-3 text-sm"><p className="eyebrow mb-1">{t("place.businessResponse")}</p>{r.business_response}</div>}
             </li>)}</ul>}
-          <ReviewForm placeId={place.id} loggedIn={!!user} />
+          <ReviewForm submit={(b) => api.submitReview(place.id, b)} loggedIn={!!user} loginHref={`/login?next=/place/${place.id}`} />
         </Section>
       </div>
 
@@ -164,36 +167,35 @@ export default function PlacePage({ params }: { params: Promise<{ id: string }> 
   </div>;
 }
 
-function Row({ k, v }: { k: string; v: React.ReactNode }) {
-  return <div className="flex justify-between gap-4"><dt className="text-ink-muted">{k}</dt><dd className="text-right">{v}</dd></div>;
+/** "Utvald i: <list> #rank" — fetches only the list(s) matching this place's category/subtype. */
+function SelectedIn({ place }: { place: PlaceDetail }) {
+  const { t, pick } = useI18n();
+  const [hits, setHits] = useState<{ key: string; title: I18nText; rank: number }[]>([]);
+  const keys = listKeysForPlace(place).join(",");
+  useEffect(() => {
+    const ctl = new AbortController();
+    setHits([]);
+    if (!keys) return;
+    Promise.all(keys.split(",").map((k) => api.list(k, undefined, { signal: ctl.signal }).catch(() => null))).then((lists) => {
+      if (ctl.signal.aborted) return;
+      setHits(lists.flatMap((l) => {
+        const e = l?.selected.find((x) => x.id === place.id);
+        return l && e ? [{ key: l.key, title: l.title_i18n, rank: e.rank }] : [];
+      }));
+    });
+    return () => ctl.abort();
+  }, [keys, place.id]);
+  if (hits.length === 0) return null;
+  return <ul className="mt-3 flex flex-wrap gap-2">{hits.map((h) => <li key={h.key}>
+    <Link href={`/best/${encodeURIComponent(h.key)}`}
+      className="pressable inline-flex items-center gap-1.5 rounded-full border border-accent/30 bg-accent-soft px-3 py-1 text-sm font-medium text-accent hover:border-accent/60">
+      <Award aria-hidden className="h-4 w-4" />
+      <span>{t("best.selectedIn")}: {pick(h.title)} <span className="tabular font-semibold">#{h.rank}</span></span>
+    </Link></li>)}</ul>;
 }
 
-function ReviewForm({ placeId, loggedIn }: { placeId: string; loggedIn: boolean }) {
-  const { t } = useI18n();
-  const [rating, setRating] = useState(0);
-  const [body, setBody] = useState("");
-  const [date, setDate] = useState("");
-  const [state, setState] = useState<"idle" | "busy" | "done">("idle");
-  const [error, setError] = useState<string | null>(null);
-  if (!loggedIn) return <p className="mt-6 text-sm"><Link className="font-medium underline" href={`/login?next=/place/${placeId}`}>{t("review.loginFirst")}</Link></p>;
-  if (state === "done") return <Notice tone="success" className="mt-6">{t("review.thanks")}</Notice>;
-  return <form className="mt-6 space-y-4 border-t border-line pt-6" onSubmit={async (e) => {
-    e.preventDefault(); setError(null);
-    if (rating < 1 || body.trim().length < 20) { setError(t("review.bodyHint")); return; }
-    setState("busy");
-    try { await api.submitReview(placeId, { rating, body: body.trim(), experience_date: date || undefined }); setState("done"); }
-    catch (err) { setError(err instanceof ApiError && err.detail ? err.detail : t("common.error")); setState("idle"); }
-  }}>
-    <h3 className="font-medium">{t("review.write")}</h3>
-    <fieldset><legend className="mb-1.5 text-sm font-medium">{t("review.rating")}</legend>
-      <div className="flex gap-1">{[1, 2, 3, 4, 5].map((i) => <button type="button" key={i} onClick={() => setRating(i)} aria-label={`${i}/5`} aria-pressed={rating === i}
-        className="pressable grid h-10 w-10 place-items-center rounded-md hover:bg-paper-2"><Star className={cn("h-6 w-6", i <= rating ? "fill-accent text-accent" : "text-line-strong")} aria-hidden /></button>)}</div></fieldset>
-    <div><Label htmlFor="rb">{t("review.body")}</Label><Textarea id="rb" value={body} onChange={(e) => setBody(e.target.value)} maxLength={5000} required />
-      <p className="mt-1 text-xs text-ink-muted">{t("review.bodyHint")}</p></div>
-    <div className="max-w-xs"><Label htmlFor="rd">{t("review.date")}</Label><Input id="rd" type="date" value={date} onChange={(e) => setDate(e.target.value)} max={new Date().toISOString().slice(0, 10)} /></div>
-    {error && <Notice tone="error">{error}</Notice>}
-    <Button type="submit" disabled={state === "busy"}>{t("review.submit")}</Button>
-  </form>;
+function Row({ k, v }: { k: string; v: React.ReactNode }) {
+  return <div className="flex justify-between gap-4"><dt className="text-ink-muted">{k}</dt><dd className="text-right">{v}</dd></div>;
 }
 
 function ClaimBox({ placeId, loggedIn }: { placeId: string; loggedIn: boolean }) {

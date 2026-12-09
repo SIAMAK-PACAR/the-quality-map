@@ -319,3 +319,130 @@ export interface PlaceSearchParams {
   limit?: number;
   offset?: number;
 }
+
+/* ---------------- "Bästa i Helsingborg" (API_BEST_OF.md) ---------------- */
+
+/** Fixed list keys known at launch. The API may add more, so list keys are typed as string elsewhere. */
+export const LIST_KEYS = ["restaurants", "cafes", "workshops", "carwash", "hair", "dentists"] as const;
+export type KnownListKey = (typeof LIST_KEYS)[number];
+
+export interface ListSummary {
+  key: string;
+  title_i18n: I18nText;
+  description_i18n: I18nText;
+  category_slug: string;
+  selected_count: number;
+  candidate_count: number;
+}
+
+/** A selected place on a best-of list: PlaceSummary + ranking evidence. */
+export interface BestEntry extends PlaceSummary {
+  rank: number;
+  assessed_at: string | null;
+  dimension_scores: Record<string, number | null>;
+  confidence_value: number;
+  /** Checklist items scored 5/5 in the latest inspection, in the request locale. */
+  highlights: string[];
+}
+
+export interface BestList {
+  key: string;
+  title_i18n: I18nText;
+  description_i18n: I18nText;
+  category_slug: string;
+  candidate_count: number;
+  updated_at: string | null;
+  selected: BestEntry[];
+}
+
+/** Body of POST /places/{id}/reviews and POST /feedback/{token}. */
+export interface ReviewIn {
+  rating: number;
+  dimension_ratings?: Partial<Record<Dimension, number>>;
+  body: string;
+  experience_date?: string;
+}
+
+export interface FeedbackTarget {
+  place: PlaceSummary;
+}
+
+export type ChecklistItemKind = "scale" | "yesno";
+
+export interface ChecklistItem {
+  id: string;
+  text_i18n: I18nText;
+  dimension: string;
+  kind: ChecklistItemKind;
+}
+
+export interface ChecklistSection {
+  title_i18n: I18nText;
+  items: ChecklistItem[];
+}
+
+export interface Checklist {
+  key: string;
+  version: string | number;
+  title_i18n: I18nText;
+  sections: ChecklistSection[];
+}
+
+export type CandidateStatus = "candidate" | "withdrawn";
+
+export interface CandidateSignal {
+  label: string;
+  url: string;
+}
+
+export interface CandidateOut {
+  entry_id: string;
+  status: CandidateStatus;
+  nomination_reason: string;
+  signals: CandidateSignal[];
+  added_at: string;
+  inspections_count: number;
+  last_inspection_at: string | null;
+  selected: boolean;
+  place: PlaceSummary;
+}
+
+export interface CandidateIn {
+  place_id: string;
+  nomination_reason: string;
+  signals?: CandidateSignal[];
+}
+
+export type VisitType = "mystery" | "announced";
+/** scale = 1–5, yesno = boolean, null = not observed (skipped). */
+export type InspectionAnswer = number | boolean | null;
+
+export interface InspectionIn {
+  list_key: string;
+  visited_at: string; // ISO date (YYYY-MM-DD)
+  visit_type: VisitType;
+  answers: Record<string, InspectionAnswer>;
+  notes?: string;
+}
+
+export interface InspectionResult {
+  inspection_id: string;
+  assessment: AssessmentResult;
+}
+
+export interface Inspection {
+  id: string;
+  list_key: string;
+  visited_at: string;
+  visit_type: VisitType;
+  assessor_email: string | null;
+  answers: Record<string, InspectionAnswer>;
+  notes: string | null;
+  created_at: string;
+}
+
+export interface FeedbackLink {
+  token: string;
+  /** "/feedback/<token>" — relative to the frontend origin. */
+  path: string;
+}

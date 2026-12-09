@@ -2,6 +2,7 @@
 import { BadgeCheck, CircleDashed, ShieldQuestion } from "lucide-react";
 import { useI18n } from "@/lib/i18n/context";
 import type { ConfidenceLevel, InfoStatus, Tier } from "@/lib/types";
+import { DIMENSIONS } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
 export const TIER_STYLE: Record<Tier, { fg: string; bg: string; hex: string }> = {
@@ -51,4 +52,15 @@ export function StatusBadge({ status, className }: { status: InfoStatus; classNa
   return <span className={cn("inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-medium",
     ok ? "border-[#BFE3D2] bg-tier-premium-soft text-tier-premium" : "border-line bg-paper text-ink-soft", className)}>
     <Icon aria-hidden className="h-3 w-3" />{t(`status.${status}`)}</span>;
+}
+
+/** Five PQI dimension bars in the tier colour. A null dimension reads "no evidence yet" — never zero. */
+export function DimensionBars({ scores, tier, className }: { scores: Record<string, number | null | undefined>; tier: Tier; className?: string }) {
+  const { t } = useI18n();
+  return <ul className={cn("space-y-2.5", className)}>{DIMENSIONS.map((d) => { const v = scores[d]; return <li key={d}>
+    <div className="flex justify-between gap-3 text-sm"><span>{t(`dim.${d}`)}</span>
+      <span className="tabular text-ink-soft">{v == null ? t("dim.noEvidence") : Math.round(v)}</span></div>
+    <div className="mt-1 h-1.5 rounded-full bg-paper-2" role="presentation">
+      {v != null && <div className="h-1.5 rounded-full" style={{ width: `${Math.max(0, Math.min(100, v))}%`, background: TIER_STYLE[tier].hex }} />}</div>
+  </li>; })}</ul>;
 }

@@ -1,0 +1,534 @@
+[
+  {
+    "name": "Frisyrmakarna i city Helsingborg",
+    "street_address": "Södra Storgatan 6",
+    "postal_code": "252 23",
+    "city": "Helsingborg",
+    "website": "https://www.frisyrmakarna.se",
+    "phone": "010-550 00 14",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "hairdresser",
+    "nomination_reason": "Rated 4.8/5 on Bokadirekt with one of the largest rating volumes in Helsingborg (4,635 ratings) and a Frisörföretagarna member.",
+    "signals": [
+      {
+        "label": "Bokadirekt 4.8/5, 4,635 ratings",
+        "url": "https://www.bokadirekt.se/frisor/helsingborg"
+      },
+      {
+        "label": "Member of Frisörföretagarna (shown on Bokadirekt profile)",
+        "url": "https://www.bokadirekt.se/places/frisyrmakarna-i-city-helsingborg-43757"
+      }
+    ],
+    "source_name": "Bokadirekt",
+    "source_url": "https://www.bokadirekt.se/places/frisyrmakarna-i-city-helsingborg-43757"
+  },
+  {
+    "name": "Larsson & Lange Helsingborg",
+    "street_address": "Strömgränden 3",
+    "postal_code": "252 20",
+    "city": "Helsingborg",
+    "website": "https://www.larssonlange.se",
+    "phone": "042-12 95 35",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "hairdresser",
+    "nomination_reason": "Salon open since April 2003, rated 4.9/5 on Bokadirekt from 3,983 ratings, and a Frisörföretagarna member.",
+    "signals": [
+      {
+        "label": "Bokadirekt 4.9/5, 3,983 ratings",
+        "url": "https://www.bokadirekt.se/frisor/helsingborg"
+      },
+      {
+        "label": "Member of Frisörföretagarna (shown on Bokadirekt profile)",
+        "url": "https://www.bokadirekt.se/places/larsson-lange-helsingborg-40846"
+      },
+      {
+        "label": "Opened April 2003 (per Bokadirekt profile)",
+        "url": "https://www.bokadirekt.se/places/larsson-lange-helsingborg-40846"
+      }
+    ],
+    "source_name": "Bokadirekt",
+    "source_url": "https://www.bokadirekt.se/places/larsson-lange-helsingborg-40846"
+  },
+  {
+    "name": "No 27 Professional Haircare",
+    "street_address": "Kullagatan 27",
+    "postal_code": "252 20",
+    "city": "Helsingborg",
+    "website": "https://www.no27.se",
+    "phone": "042-24 02 20",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "hairdresser",
+    "nomination_reason": "Frisörföretagarna member whose staff hold mästarbrev and gesällbrev, rated 4.9/5 on Bokadirekt from 2,947 ratings, citing 'Årets salong 2023'.",
+    "signals": [
+      {
+        "label": "Bokadirekt 4.9/5, 2,947 ratings",
+        "url": "https://www.bokadirekt.se/frisor/helsingborg?page=2"
+      },
+      {
+        "label": "Member of Frisörföretagarna (shown on Bokadirekt profile)",
+        "url": "https://www.bokadirekt.se/places/no-27-professional-haircare-40784"
+      },
+      {
+        "label": "Staff with mästarbrev (2) and gesällbrev (4) listed on profile",
+        "url": "https://www.bokadirekt.se/places/no-27-professional-haircare-40784"
+      },
+      {
+        "label": "Profile cites 'Årets salong 2023' (self-reported)",
+        "url": "https://www.bokadirekt.se/places/no-27-professional-haircare-40784"
+      }
+    ],
+    "source_name": "Bokadirekt",
+    "source_url": "https://www.bokadirekt.se/places/no-27-professional-haircare-40784"
+  },
+  {
+    "name": "The Hairday",
+    "street_address": "Drottninggatan 13",
+    "postal_code": "252 21",
+    "city": "Helsingborg",
+    "website": null,
+    "phone": "042-32 28 55",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "hairdresser",
+    "nomination_reason": "Frisörföretagarna member rated 4.9/5 on Bokadirekt from about 1,900+ ratings.",
+    "signals": [
+      {
+        "label": "Bokadirekt 4.9/5, 1,944 ratings (listing)",
+        "url": "https://www.bokadirekt.se/frisor/helsingborg?page=2"
+      },
+      {
+        "label": "Member of Frisörföretagarna (shown on Bokadirekt profile)",
+        "url": "https://www.bokadirekt.se/places/the-hairday-41462"
+      }
+    ],
+    "source_name": "Bokadirekt",
+    "source_url": "https://www.bokadirekt.se/places/the-hairday-41462"
+  },
+  {
+    "name": "Tim's Haircut",
+    "street_address": "Fågelsångsgatan 3",
+    "postal_code": "252 20",
+    "city": "Helsingborg",
+    "website": "https://www.timshaircut.se",
+    "phone": "042-24 02 50",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "hairdresser",
+    "nomination_reason": "In business since 1990, all stylists hold gesällbrev, Frisörföretagarna member, and rated 4.9/5 on Reco from 457 reviews with a Reco 'Best in Sweden 2026' badge.",
+    "signals": [
+      {
+        "label": "Reco 4.9/5, 457 reviews; Best In Sweden 2026 (Frisörsalong, Top Ten)",
+        "url": "https://www.reco.se/tim-s-haircut-ab"
+      },
+      {
+        "label": "Founded 1990; all hairdressers have gesällbrev; Frisörföretagarna member (own website)",
+        "url": "https://www.timshaircut.se"
+      },
+      {
+        "label": "States it was named Årets frisörföretagare i Sverige (self-reported, own website)",
+        "url": "https://www.timshaircut.se"
+      }
+    ],
+    "source_name": "Reco",
+    "source_url": "https://www.reco.se/tim-s-haircut-ab"
+  },
+  {
+    "name": "Platinum Barbershop",
+    "street_address": "Nedre Långvinkelsgatan 49",
+    "postal_code": "252 34",
+    "city": "Helsingborg",
+    "website": null,
+    "phone": "070-751 27 46",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "barber",
+    "nomination_reason": "Barbershop rated 4.9/5 on Bokadirekt from roughly 1,600 ratings, with over 30 years of stated experience.",
+    "signals": [
+      {
+        "label": "Bokadirekt 4.9/5, ~1,583-1,611 ratings",
+        "url": "https://www.bokadirekt.se/places/platinum-barbershop-46543"
+      },
+      {
+        "label": "Listing on Bokadirekt barber list for Helsingborg",
+        "url": "https://www.bokadirekt.se/barberare/helsingborg"
+      },
+      {
+        "label": "Profile states 'Mer 30 år erfarenhet'",
+        "url": "https://www.bokadirekt.se/places/platinum-barbershop-46543"
+      }
+    ],
+    "source_name": "Bokadirekt",
+    "source_url": "https://www.bokadirekt.se/places/platinum-barbershop-46543"
+  },
+  {
+    "name": "Maximalno Hair",
+    "street_address": "Drottninggatan 42",
+    "postal_code": "252 21",
+    "city": "Helsingborg",
+    "website": "https://www.maximalno.se",
+    "phone": "042-13 15 14",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "hairdresser",
+    "nomination_reason": "Founded in 2009 by a certified frisörmästare, Frisörföretagarna member, rated 4.9/5 on Bokadirekt from about 540 ratings.",
+    "signals": [
+      {
+        "label": "Bokadirekt 4.9/5, 542 ratings",
+        "url": "https://www.bokadirekt.se/places/maximalno-hair-41122"
+      },
+      {
+        "label": "Member of Frisörföretagarna (shown on Bokadirekt profile)",
+        "url": "https://www.bokadirekt.se/places/maximalno-hair-41122"
+      },
+      {
+        "label": "Owner certified frisörmästare (2011); founded 2009 (per profile)",
+        "url": "https://www.bokadirekt.se/places/maximalno-hair-41122"
+      }
+    ],
+    "source_name": "Bokadirekt",
+    "source_url": "https://www.bokadirekt.se/places/maximalno-hair-41122"
+  },
+  {
+    "name": "Salong Saks",
+    "street_address": "Södra Kyrkogatan 16",
+    "postal_code": "252 23",
+    "city": "Helsingborg",
+    "website": null,
+    "phone": "042-21 68 86",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "hairdresser",
+    "nomination_reason": "Salon with over 20 years in Helsingborg, Frisörföretagarna member, gesällbrev-qualified staff, rated 4.8/5 on Bokadirekt from 668 ratings.",
+    "signals": [
+      {
+        "label": "Bokadirekt 4.8/5, 668 ratings",
+        "url": "https://www.bokadirekt.se/places/salong-saks-8056"
+      },
+      {
+        "label": "Member of Frisörföretagarna (shown on Bokadirekt profile)",
+        "url": "https://www.bokadirekt.se/places/salong-saks-8056"
+      },
+      {
+        "label": "Over 20 years in Helsingborg; stylist with gesällbrev (per profile)",
+        "url": "https://www.bokadirekt.se/places/salong-saks-8056"
+      }
+    ],
+    "source_name": "Bokadirekt",
+    "source_url": "https://www.bokadirekt.se/places/salong-saks-8056"
+  },
+  {
+    "name": "Saxin, Frisör & Shop",
+    "street_address": "Båthusgatan 1",
+    "postal_code": "252 67",
+    "city": "Helsingborg",
+    "website": "https://www.saxin.se",
+    "phone": "042-13 03 60",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "hairdresser",
+    "nomination_reason": "Frisörföretagarna member run by a gesäll-qualified hairdresser with over 40 years of experience, rated 4.9/5 on Bokadirekt from 430 ratings.",
+    "signals": [
+      {
+        "label": "Bokadirekt 4.9/5, 430 ratings",
+        "url": "https://www.bokadirekt.se/places/saxin-frisor-shop-59240"
+      },
+      {
+        "label": "Member of Frisörföretagarna (shown on Bokadirekt profile)",
+        "url": "https://www.bokadirekt.se/places/saxin-frisor-shop-59240"
+      },
+      {
+        "label": "Owner is gesäll with 40+ years' experience (per profile)",
+        "url": "https://www.bokadirekt.se/places/saxin-frisor-shop-59240"
+      }
+    ],
+    "source_name": "Bokadirekt",
+    "source_url": "https://www.bokadirekt.se/places/saxin-frisor-shop-59240"
+  },
+  {
+    "name": "Salong Amazing Beauty Center Helsingborg",
+    "street_address": "Södra Kyrkogatan 10C",
+    "postal_code": "252 23",
+    "city": "Helsingborg",
+    "website": null,
+    "phone": "076-186 69 09",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "hairdresser",
+    "nomination_reason": "Frisörföretagarna member specialising in extensions, colour and afro hair, rated 4.9/5 on Bokadirekt from 821 ratings.",
+    "signals": [
+      {
+        "label": "Bokadirekt 4.88/5, 821 ratings",
+        "url": "https://www.bokadirekt.se/places/salong-amazing-beauty-center-helsingborg-19919"
+      },
+      {
+        "label": "Member of Frisörföretagarna (shown on Bokadirekt profile)",
+        "url": "https://www.bokadirekt.se/places/salong-amazing-beauty-center-helsingborg-19919"
+      }
+    ],
+    "source_name": "Bokadirekt",
+    "source_url": "https://www.bokadirekt.se/places/salong-amazing-beauty-center-helsingborg-19919"
+  },
+  {
+    "name": "Oceansalongen",
+    "street_address": "Tranemansgatan 48",
+    "postal_code": "252 49",
+    "city": "Helsingborg",
+    "website": null,
+    "phone": "076-569 65 42",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "hairdresser",
+    "nomination_reason": "Hair salon and barbershop rated 4.9/5 on Bokadirekt from about 900 ratings.",
+    "signals": [
+      {
+        "label": "Bokadirekt 4.9/5, 892-905 ratings",
+        "url": "https://www.bokadirekt.se/places/oceansalongen-37181"
+      },
+      {
+        "label": "Listed on Bokadirekt barber list for Helsingborg",
+        "url": "https://www.bokadirekt.se/barberare/helsingborg"
+      }
+    ],
+    "source_name": "Bokadirekt",
+    "source_url": "https://www.bokadirekt.se/places/oceansalongen-37181"
+  },
+  {
+    "name": "Karl's frisörsalong",
+    "street_address": "S:t Jörgens plats 6",
+    "postal_code": "252 20",
+    "city": "Helsingborg",
+    "website": null,
+    "phone": "076-872 00 37",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "hairdresser",
+    "nomination_reason": "Hair salon rated 4.9/5 on Bokadirekt from 795 ratings.",
+    "signals": [
+      {
+        "label": "Bokadirekt 4.9/5, 795 ratings",
+        "url": "https://www.bokadirekt.se/places/karls-frisorsalong-29402"
+      },
+      {
+        "label": "Listed on Bokadirekt hairdresser list for Helsingborg",
+        "url": "https://www.bokadirekt.se/frisor/helsingborg"
+      }
+    ],
+    "source_name": "Bokadirekt",
+    "source_url": "https://www.bokadirekt.se/places/karls-frisorsalong-29402"
+  },
+  {
+    "name": "Bellezza",
+    "street_address": "Nedre Långvinkelsgatan 32",
+    "postal_code": "252 34",
+    "city": "Helsingborg",
+    "website": "https://www.bellezzahbg.se",
+    "phone": "073-596 14 55",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "hairdresser",
+    "nomination_reason": "Hair salon rated 4.9/5 on Bokadirekt from 771 ratings.",
+    "signals": [
+      {
+        "label": "Bokadirekt 4.9/5, 771 ratings",
+        "url": "https://www.bokadirekt.se/places/bellezza-43153"
+      },
+      {
+        "label": "Listed on Bokadirekt hairdresser list for Helsingborg",
+        "url": "https://www.bokadirekt.se/frisor/helsingborg?page=2"
+      }
+    ],
+    "source_name": "Bokadirekt",
+    "source_url": "https://www.bokadirekt.se/places/bellezza-43153"
+  },
+  {
+    "name": "Haircut by Lina (STRAND&ARCH)",
+    "street_address": "Rektorsgatan 24",
+    "postal_code": "254 36",
+    "city": "Helsingborg",
+    "website": "https://www.strandarch.se",
+    "phone": "042-13 17 80",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "hairdresser",
+    "nomination_reason": "Hair salon whose owner has over 13 years as a hairdresser, rated 4.8/5 on Bokadirekt from 744 ratings.",
+    "signals": [
+      {
+        "label": "Bokadirekt 4.8/5, 744 ratings",
+        "url": "https://www.bokadirekt.se/places/haircut-by-lina-45338"
+      },
+      {
+        "label": "Owner 13+ years as hairdresser (per profile)",
+        "url": "https://www.bokadirekt.se/places/haircut-by-lina-45338"
+      }
+    ],
+    "source_name": "Bokadirekt",
+    "source_url": "https://www.bokadirekt.se/places/haircut-by-lina-45338"
+  },
+  {
+    "name": "Guldsaxen Barbershop & Frisör",
+    "street_address": "Furutorpsgatan 68A",
+    "postal_code": "252 45",
+    "city": "Helsingborg",
+    "website": null,
+    "phone": "079-336 62 45",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "barber",
+    "nomination_reason": "Barbershop rated 4.9/5 on Bokadirekt from over 700 ratings.",
+    "signals": [
+      {
+        "label": "Bokadirekt 4.9/5, 716-734 ratings",
+        "url": "https://www.bokadirekt.se/places/guldsaxen-barbershop-frisor-i-helsingborg-42022"
+      },
+      {
+        "label": "Listed on Bokadirekt barber list for Helsingborg",
+        "url": "https://www.bokadirekt.se/barberare/helsingborg"
+      }
+    ],
+    "source_name": "Bokadirekt",
+    "source_url": "https://www.bokadirekt.se/places/guldsaxen-barbershop-frisor-i-helsingborg-42022"
+  },
+  {
+    "name": "BLEACH Helsingborg",
+    "street_address": "Norra Storgatan 16",
+    "postal_code": "252 20",
+    "city": "Helsingborg",
+    "website": null,
+    "phone": "042-517 81",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "hairdresser",
+    "nomination_reason": "Shared salon of independent stylists rated 5.0/5 on Bokadirekt from over 700 ratings.",
+    "signals": [
+      {
+        "label": "Bokadirekt 5.0/5, 703-728 ratings",
+        "url": "https://www.bokadirekt.se/places/bleach-helsingborg-58213"
+      },
+      {
+        "label": "Listed on Bokadirekt hairdresser list for Helsingborg",
+        "url": "https://www.bokadirekt.se/frisor/helsingborg"
+      }
+    ],
+    "source_name": "Bokadirekt",
+    "source_url": "https://www.bokadirekt.se/places/bleach-helsingborg-58213"
+  },
+  {
+    "name": "Darko",
+    "street_address": "Nynäsgatan 7",
+    "postal_code": "252 52",
+    "city": "Helsingborg",
+    "website": null,
+    "phone": "076-401 34 96",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "hairdresser",
+    "nomination_reason": "Hair salon run by a hairdresser with 20 years in the trade, rated 5.0/5 on Bokadirekt from 706 ratings.",
+    "signals": [
+      {
+        "label": "Bokadirekt 5.0/5, 706 ratings",
+        "url": "https://www.bokadirekt.se/places/darko-34771"
+      },
+      {
+        "label": "Owner 20 years as hairdresser (per profile)",
+        "url": "https://www.bokadirekt.se/places/darko-34771"
+      }
+    ],
+    "source_name": "Bokadirekt",
+    "source_url": "https://www.bokadirekt.se/places/darko-34771"
+  },
+  {
+    "name": "Hair By Felicia",
+    "street_address": "Kopparmöllegatan 20",
+    "postal_code": "254 35",
+    "city": "Helsingborg",
+    "website": null,
+    "phone": "079-351 39 93",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "hairdresser",
+    "nomination_reason": "Hair stylist rated 4.9/5 on Bokadirekt from 660 ratings.",
+    "signals": [
+      {
+        "label": "Bokadirekt 4.9/5, 660 ratings",
+        "url": "https://www.bokadirekt.se/places/hair-by-felicia-57359"
+      },
+      {
+        "label": "Listed on Bokadirekt hairdresser list for Helsingborg",
+        "url": "https://www.bokadirekt.se/frisor/helsingborg"
+      }
+    ],
+    "source_name": "Bokadirekt",
+    "source_url": "https://www.bokadirekt.se/places/hair-by-felicia-57359"
+  },
+  {
+    "name": "Dlo style Frisör & Barbershop",
+    "street_address": "Drottninggatan 44",
+    "postal_code": "252 21",
+    "city": "Helsingborg",
+    "website": null,
+    "phone": "072-918 77 64",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "barber",
+    "nomination_reason": "Hairdresser and barbershop with stylists of 13-15 years' experience, rated 4.9/5 on Bokadirekt from about 600 ratings.",
+    "signals": [
+      {
+        "label": "Bokadirekt 4.9/5, 599-624 ratings",
+        "url": "https://www.bokadirekt.se/places/dlo-style-frisor-barbershop-48914"
+      },
+      {
+        "label": "Listed on Bokadirekt barber list for Helsingborg",
+        "url": "https://www.bokadirekt.se/barberare/helsingborg"
+      }
+    ],
+    "source_name": "Bokadirekt",
+    "source_url": "https://www.bokadirekt.se/places/dlo-style-frisor-barbershop-48914"
+  },
+  {
+    "name": "Salong Valentina",
+    "street_address": "Drottninggatan 76",
+    "postal_code": "252 21",
+    "city": "Helsingborg",
+    "website": null,
+    "phone": "076-026 06 19",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "hairdresser",
+    "nomination_reason": "Salon opened in 2023 by a hairdresser working since 2008, rated 4.9/5 on Bokadirekt from 564 ratings.",
+    "signals": [
+      {
+        "label": "Bokadirekt 4.9/5, 564 ratings",
+        "url": "https://www.bokadirekt.se/places/salong-valentina-52297"
+      },
+      {
+        "label": "Owner hairdresser since 2008 (per profile)",
+        "url": "https://www.bokadirekt.se/places/salong-valentina-52297"
+      }
+    ],
+    "source_name": "Bokadirekt",
+    "source_url": "https://www.bokadirekt.se/places/salong-valentina-52297"
+  }
+]

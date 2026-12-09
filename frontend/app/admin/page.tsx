@@ -2,18 +2,20 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
+import { CandidatesAdmin } from "@/components/admin/CandidatesAdmin";
 import { ScoreBadge, StatusBadge, TierBadge } from "@/components/quality";
 import { Button, Card, Input, Label, Notice, Select, Skeleton, Textarea } from "@/components/ui/primitives";
 import { api, ApiError } from "@/lib/api";
 import { useAuth } from "@/lib/auth";
+import { useI18n } from "@/lib/i18n/context";
 import type { AdminAppeal, AdminClaim, AdminPlaceSummary, AdminReview, AdminVerification, AssessmentResult,
   AuditEntry, Category, InfoStatus, PlaceInput, VerificationType } from "@/lib/types";
 import { INFO_STATUSES, VERIFICATION_TYPES } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
-const TABS = ["overview", "places", "verifications", "reviews", "claims", "appeals", "audit"] as const;
+const TABS = ["overview", "lists", "places", "verifications", "reviews", "claims", "appeals", "audit"] as const;
 type Tab = (typeof TABS)[number];
-const LABEL: Record<Tab, string> = { overview: "Översikt", places: "Platser", verifications: "Verifieringar",
+const LABEL: Record<Tab, string> = { overview: "Översikt", lists: "Kandidater & inspektioner", places: "Platser", verifications: "Verifieringar",
   reviews: "Omdömen", claims: "Anspråk", appeals: "Överklaganden", audit: "Granskningslogg" };
 const errText = (e: unknown) => (e instanceof ApiError && e.detail ? e.detail : "Något gick fel.");
 const dt = (s?: string | null) => (s ? new Date(s).toLocaleString("sv-SE", { dateStyle: "short", timeStyle: "short" }) : "—");
@@ -21,6 +23,7 @@ const dt = (s?: string | null) => (s ? new Date(s).toLocaleString("sv-SE", { dat
 export default function AdminPage() {
   const { user, ready } = useAuth();
   const router = useRouter();
+  const { t } = useI18n();
   const [tab, setTab] = useState<Tab>("overview");
   useEffect(() => { if (ready && (!user || (user.role !== "admin" && user.role !== "assessor"))) router.replace("/login?next=/admin"); }, [ready, user, router]);
   if (!ready || !user) return <div className="container py-12"><Skeleton className="h-64" /></div>;
@@ -29,10 +32,10 @@ export default function AdminPage() {
     <p className="mt-1 text-sm text-ink-muted">{user.email} · {user.role}</p>
     <div role="tablist" className="mt-6 flex gap-1 overflow-x-auto border-b border-line">
       {TABS.map((x) => <button key={x} role="tab" aria-selected={tab === x} onClick={() => setTab(x)}
-        className={cn("whitespace-nowrap border-b-2 px-4 py-2.5 text-sm font-medium", tab === x ? "border-ink text-ink" : "border-transparent text-ink-soft hover:text-ink")}>{LABEL[x]}</button>)}
+        className={cn("whitespace-nowrap border-b-2 px-4 py-2.5 text-sm font-medium", tab === x ? "border-ink text-ink" : "border-transparent text-ink-soft hover:text-ink")}>{x === "lists" ? t("cand.tab") : LABEL[x]}</button>)}
     </div>
     <div className="mt-6">
-      {tab === "overview" && <Overview />}{tab === "places" && <Places />}{tab === "verifications" && <Verifications />}
+      {tab === "overview" && <Overview />}{tab === "lists" && <CandidatesAdmin />}{tab === "places" && <Places />}{tab === "verifications" && <Verifications />}
       {tab === "reviews" && <Reviews />}{tab === "claims" && <Claims />}{tab === "appeals" && <Appeals />}{tab === "audit" && <Audit />}
     </div>
   </div>;

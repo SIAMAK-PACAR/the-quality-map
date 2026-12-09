@@ -1,0 +1,405 @@
+[
+  {
+    "name": "Bruket Kaffebar",
+    "street_address": "Bruksgatan 9",
+    "postal_code": "252 23",
+    "city": "Helsingborg",
+    "website": "http://www.bruketkaffebar.se/",
+    "phone": "+46 73 466 20 72",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "cafe",
+    "nomination_reason": "Neighbourhood café rated 91 points in the Falstaff Coffee Guide Nordics 2026, with 800+ Google reviews at 4.6.",
+    "signals": [
+      {
+        "label": "Falstaff Coffee Guide Nordics 2026 – 91 points",
+        "url": "https://www.falstaff.com/en/cafes/bruket-kaffebar"
+      },
+      {
+        "label": "Falstaff best cafés in Sweden 2026 list (noted as Café of the Year 2024)",
+        "url": "https://www.falstaff.com/nordics/the-best/falstaff-coffee-guide-nordics-2026-the-best-cafes-in-sweden"
+      },
+      {
+        "label": "Google 4.6 from 806 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/list/geoCategory/283465"
+      },
+      {
+        "label": "Tripadvisor 4.6 from 117 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-c8-Helsingborg_Skane_County.html"
+      }
+    ],
+    "source_name": "Falstaff Coffee Guide Nordics 2026",
+    "source_url": "https://www.falstaff.com/en/cafes/bruket-kaffebar"
+  },
+  {
+    "name": "Brödkultur 2.0",
+    "street_address": "Sofierovägen 126",
+    "postal_code": "254 82",
+    "city": "Helsingborg",
+    "website": "https://brodkultur.se/",
+    "phone": "+46 70 938 49 03",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "cafe",
+    "nomination_reason": "Sourdough bakery-café at the Sofiero estate rated 90 points in the Falstaff Coffee Guide Nordics 2026 and recommended by Visit Skåne.",
+    "signals": [
+      {
+        "label": "Falstaff Coffee Guide Nordics 2026 – 90 points",
+        "url": "https://www.falstaff.com/nordics/cafes/broedkultur-20"
+      },
+      {
+        "label": "Falstaff best cafés in Sweden 2026 list",
+        "url": "https://www.falstaff.com/nordics/the-best/falstaff-coffee-guide-nordics-2026-the-best-cafes-in-sweden"
+      },
+      {
+        "label": "Recommended in Visit Skåne 'great cafés in Skåne'",
+        "url": "https://visitskane.com/food-drinks/great-cafes-skane"
+      },
+      {
+        "label": "Google 4.3 from 892 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/list/geoCategory/283465"
+      }
+    ],
+    "source_name": "Falstaff Coffee Guide Nordics 2026",
+    "source_url": "https://www.falstaff.com/nordics/cafes/broedkultur-20"
+  },
+  {
+    "name": "Ebbas Fik",
+    "street_address": "Bruksgatan 20",
+    "postal_code": "252 23",
+    "city": "Helsingborg",
+    "website": "http://www.ebbasfik.se/",
+    "phone": "+46 42 28 14 40",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "cafe",
+    "nomination_reason": "Retro-style café featured in the ArrivalGuides Helsingborg guide, with over 1,100 Google reviews at 4.5 and 460 Tripadvisor reviews.",
+    "signals": [
+      {
+        "label": "Google 4.5 from 1,116 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/place/details/2859119"
+      },
+      {
+        "label": "Tripadvisor 4.2 from 460 reviews (first in café listing)",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-c8-Helsingborg_Skane_County.html"
+      },
+      {
+        "label": "Featured in ArrivalGuides Helsingborg cafés",
+        "url": "https://www.arrivalguides.com/en/Travelguide/FAMILJENHELSINGBORG/cafes/ebbas-fik-75435"
+      }
+    ],
+    "source_name": "Wanderlog (Google ratings)",
+    "source_url": "https://wanderlog.com/place/details/2859119"
+  },
+  {
+    "name": "Backhaus Bageri & Café",
+    "street_address": "Järnvägsgatan 13",
+    "postal_code": "252 24",
+    "city": "Helsingborg",
+    "website": "http://www.backhaus.se/",
+    "phone": "+46 42 14 55 00",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "cafe",
+    "nomination_reason": "Bakery-café with over 1,000 Google reviews averaging 4.5.",
+    "signals": [
+      {
+        "label": "Google 4.5 from 1,019 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/place/details/2859159/backhaus-bageri--caf%C3%A9"
+      },
+      {
+        "label": "Tripadvisor 4.4 from 59 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-c8-Helsingborg_Skane_County.html"
+      },
+      {
+        "label": "Listed in Thatsup Helsingborg bakeries",
+        "url": "https://thatsup.co.uk/helsingborg/explore/bakery/"
+      }
+    ],
+    "source_name": "Wanderlog (Google ratings)",
+    "source_url": "https://wanderlog.com/place/details/2859159/backhaus-bageri--caf%C3%A9"
+  },
+  {
+    "name": "Margit Café",
+    "street_address": "Kullagatan 36",
+    "postal_code": "252 20",
+    "city": "Helsingborg",
+    "website": "https://margitcafe.se/",
+    "phone": "+46 70 009 36 63",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "cafe",
+    "nomination_reason": "Café-bar rated 4.7 on Google from nearly 400 reviews and 4.8 on Tripadvisor.",
+    "signals": [
+      {
+        "label": "Google 4.7 from 388 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/place/details/7633149"
+      },
+      {
+        "label": "Tripadvisor 4.8 from 24 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-c8-Helsingborg_Skane_County.html"
+      }
+    ],
+    "source_name": "Wanderlog (Google ratings)",
+    "source_url": "https://wanderlog.com/place/details/7633149"
+  },
+  {
+    "name": "Fahlmans Konditori",
+    "street_address": "Stortorget 11",
+    "postal_code": "252 20",
+    "city": "Helsingborg",
+    "website": "http://www.fahlmans.se/",
+    "phone": "+46 42 21 30 60",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "cafe",
+    "nomination_reason": "Classic patisserie on Stortorget featured in the ArrivalGuides Helsingborg guide, with nearly 1,700 Google reviews at 4.2.",
+    "signals": [
+      {
+        "label": "Google 4.2 from 1,679 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/place/details/2859163"
+      },
+      {
+        "label": "Featured in ArrivalGuides Helsingborg cafés",
+        "url": "https://www.arrivalguides.com/en/Travelguide/FAMILJENHELSINGBORG/cafes/fahlmans-konditori-87064"
+      },
+      {
+        "label": "Tripadvisor 3.8 from 263 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-c8-Helsingborg_Skane_County.html"
+      }
+    ],
+    "source_name": "ArrivalGuides Helsingborg",
+    "source_url": "https://www.arrivalguides.com/en/Travelguide/FAMILJENHELSINGBORG/cafes/fahlmans-konditori-87064"
+  },
+  {
+    "name": "Café Étoile",
+    "street_address": "Drottninggatan 27",
+    "postal_code": "252 21",
+    "city": "Helsingborg",
+    "website": "https://cafeetoile.se/",
+    "phone": "+46 70 941 09 00",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "cafe",
+    "nomination_reason": "French-style café featured in the ArrivalGuides Helsingborg guide, with 500+ Google reviews and a 4.3 Tripadvisor rating.",
+    "signals": [
+      {
+        "label": "Featured in ArrivalGuides Helsingborg cafés",
+        "url": "https://www.arrivalguides.com/en/Travelguide/FAMILJENHELSINGBORG/cafes/cafe-etoile-87066"
+      },
+      {
+        "label": "Google 4.1 from 516 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/list/geoCategory/283465"
+      },
+      {
+        "label": "Tripadvisor 4.3 from 151 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-c8-Helsingborg_Skane_County.html"
+      }
+    ],
+    "source_name": "ArrivalGuides Helsingborg",
+    "source_url": "https://www.arrivalguides.com/en/Travelguide/FAMILJENHELSINGBORG/cafes/cafe-etoile-87066"
+  },
+  {
+    "name": "Linneaträdgården",
+    "street_address": "Mariehällsvägen 100",
+    "postal_code": "254 50",
+    "city": "Helsingborg",
+    "website": "http://www.linneatradgarden.se/",
+    "phone": "+46 42 24 24 27",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "cafe",
+    "nomination_reason": "Garden café with 860 Google reviews averaging 4.4.",
+    "signals": [
+      {
+        "label": "Google 4.4 from 860 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/place/details/2024437"
+      },
+      {
+        "label": "Tripadvisor 4.3 from 72 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-c8-Helsingborg_Skane_County.html"
+      }
+    ],
+    "source_name": "Wanderlog (Google ratings)",
+    "source_url": "https://wanderlog.com/place/details/2024437"
+  },
+  {
+    "name": "Två Systrar",
+    "street_address": "Övre Långvinkelsgatan 91",
+    "postal_code": "254 36",
+    "city": "Helsingborg",
+    "website": "https://tvasystrar-norr.uviawebb.se/",
+    "phone": "+46 42 13 57 00",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "cafe",
+    "nomination_reason": "Konditori with 865 Google reviews averaging 4.3.",
+    "signals": [
+      {
+        "label": "Google 4.3 from 865 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/place/details/2859130"
+      },
+      {
+        "label": "Tripadvisor 4.2 from 53 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-c8-Helsingborg_Skane_County.html"
+      }
+    ],
+    "source_name": "Wanderlog (Google ratings)",
+    "source_url": "https://wanderlog.com/place/details/2859130"
+  },
+  {
+    "name": "Ginger Hälsobar",
+    "street_address": "Kolmätaregränden 6",
+    "postal_code": "252 20",
+    "city": "Helsingborg",
+    "website": null,
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "cafe",
+    "nomination_reason": "Health café rated 4.6 on Google from nearly 500 ratings and 4.5 on Tripadvisor.",
+    "signals": [
+      {
+        "label": "Google 4.6 from 493 ratings (shown on Thatsup)",
+        "url": "https://thatsup.co.uk/helsingborg/cafe/ginger-halsobar/"
+      },
+      {
+        "label": "Tripadvisor 4.5 from 57 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-c8-Helsingborg_Skane_County.html"
+      }
+    ],
+    "source_name": "Thatsup",
+    "source_url": "https://thatsup.co.uk/helsingborg/cafe/ginger-halsobar/"
+  },
+  {
+    "name": "Sweet House Café",
+    "street_address": "Södergatan 18",
+    "postal_code": "252 25",
+    "city": "Helsingborg",
+    "website": "https://sweethousecafe.se/",
+    "phone": "+46 70 060 47 07",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "cafe",
+    "nomination_reason": "Café with nearly 700 Google reviews averaging 4.4.",
+    "signals": [
+      {
+        "label": "Google 4.4 from 691 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/list/geoCategory/283465"
+      },
+      {
+        "label": "Listed in Thatsup Helsingborg cafés",
+        "url": "https://thatsup.co.uk/helsingborg/explore/skane/cafe/stay-long/"
+      }
+    ],
+    "source_name": "Wanderlog (Google ratings)",
+    "source_url": "https://wanderlog.com/list/geoCategory/283465"
+  },
+  {
+    "name": "Café Dalstugan",
+    "street_address": "Ådalsgatan 12",
+    "postal_code": "253 73",
+    "city": "Helsingborg",
+    "website": "http://www.dalstugan.se/",
+    "phone": "+46 70 629 22 58",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "cafe",
+    "nomination_reason": "Café in Gantofta (Helsingborg municipality) rated 4.5 on Google from nearly 300 reviews.",
+    "signals": [
+      {
+        "label": "Google 4.5 from 293 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/place/details/3093835"
+      },
+      {
+        "label": "Tripadvisor 4.2 from 12 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-c8-Helsingborg_Skane_County.html"
+      }
+    ],
+    "source_name": "Wanderlog (Google ratings)",
+    "source_url": "https://wanderlog.com/place/details/3093835"
+  },
+  {
+    "name": "Möllebacken Restaurant & Café",
+    "street_address": "Bergaliden 11",
+    "postal_code": "252 23",
+    "city": "Helsingborg",
+    "website": "http://www.mollebacken.com/",
+    "phone": "+46 76 882 90 54",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "cafe",
+    "nomination_reason": "Café-restaurant rated 4.5 on Google from about 160 reviews.",
+    "signals": [
+      {
+        "label": "Google 4.5 from 159 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/place/details/3093854/mollebacken-restaurant--cafe"
+      }
+    ],
+    "source_name": "Wanderlog (Google ratings)",
+    "source_url": "https://wanderlog.com/place/details/3093854/mollebacken-restaurant--cafe"
+  },
+  {
+    "name": "Zoégas Café",
+    "street_address": "Drottninggatan 30",
+    "postal_code": "252 21",
+    "city": "Helsingborg",
+    "website": null,
+    "phone": "+46 42 21 63 00",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "cafe",
+    "nomination_reason": "Café run by Café 1886 featured in the ArrivalGuides Helsingborg guide and offering coffee tastings bookable through Visit Helsingborg.",
+    "signals": [
+      {
+        "label": "Featured in ArrivalGuides Helsingborg cafés",
+        "url": "https://www.arrivalguides.com/en/Travelguide/FAMILJENHELSINGBORG/cafes/zoegas-cafe-87065"
+      },
+      {
+        "label": "Coffee tasting bookable via Visit Helsingborg",
+        "url": "https://book.visithelsingborg.com/en/adventure/1530-coffee-tasting-at-zoegas-cafe"
+      },
+      {
+        "label": "Tripadvisor 4.4 from 49 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-c8-Helsingborg_Skane_County.html"
+      }
+    ],
+    "source_name": "ArrivalGuides Helsingborg",
+    "source_url": "https://www.arrivalguides.com/en/Travelguide/FAMILJENHELSINGBORG/cafes/zoegas-cafe-87065"
+  },
+  {
+    "name": "Cafe Ray",
+    "street_address": "Södra Storgatan 39A",
+    "postal_code": "252 23",
+    "city": "Helsingborg",
+    "website": null,
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "cafe",
+    "nomination_reason": "Specialty coffee café listed by European Coffee Trip.",
+    "signals": [
+      {
+        "label": "Listed on European Coffee Trip",
+        "url": "https://europeancoffeetrip.com/?p=45492"
+      }
+    ],
+    "source_name": "European Coffee Trip",
+    "source_url": "https://europeancoffeetrip.com/?p=45492"
+  }
+]

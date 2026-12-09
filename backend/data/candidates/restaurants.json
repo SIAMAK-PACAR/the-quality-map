@@ -1,0 +1,578 @@
+[
+  {
+    "name": "Sillen & Makrillen",
+    "street_address": "Gröningen Norra 1",
+    "postal_code": "254 33",
+    "city": "Helsingborg",
+    "website": "https://www.sillenmakrillen.se/",
+    "phone": "+46 42 28 15 53",
+    "lat": 56.055733,
+    "lng": 12.680946,
+    "org_number": null,
+    "subtype": "restaurant",
+    "nomination_reason": "Waterfront seafood restaurant listed at White Guide Fine Level 2026, rated 88 Falstaff points, and highly rated on Google and Tripadvisor.",
+    "signals": [
+      {
+        "label": "White Guide Sweden 2026 – Fine Level",
+        "url": "https://www.enprimeurclub.com/restaurants/sillen-makrillen-helsingborg-restaurant"
+      },
+      {
+        "label": "Star Wine List – White Star",
+        "url": "https://www.enprimeurclub.com/restaurants/sillen-makrillen-helsingborg-restaurant"
+      },
+      {
+        "label": "Falstaff Restaurant & Bistro Guide Nordics 2026 – 88 points",
+        "url": "https://www.falstaff.com/en/restaurants/sillen-makrillen"
+      },
+      {
+        "label": "Google 4.5 from 1,001 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+      },
+      {
+        "label": "Tripadvisor 4.4 from 686 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-Helsingborg_Skane_County.html"
+      },
+      {
+        "label": "Recommended by Olive Magazine (2019) and Strawberry Hotels",
+        "url": "https://olivemagazine.com/travel/europe/scandinavia/10-of-the-best-places-to-eat-and-drink-in-northwest-skane"
+      }
+    ],
+    "source_name": "White Guide Sweden 2026 (via En Primeur Club)",
+    "source_url": "https://www.enprimeurclub.com/restaurants/sillen-makrillen-helsingborg-restaurant"
+  },
+  {
+    "name": "Restaurang Creo",
+    "street_address": "Bruksgatan 18",
+    "postal_code": "252 23",
+    "city": "Helsingborg",
+    "website": "https://www.restaurangcreo.se/",
+    "phone": "042-16 30 03",
+    "lat": 56.0450877,
+    "lng": 12.6964214,
+    "org_number": null,
+    "subtype": "restaurant",
+    "nomination_reason": "Modern Nordic restaurant listed at White Guide Fine Level 2026 and rated 89 Falstaff points, the highest Falstaff score found in Helsingborg.",
+    "signals": [
+      {
+        "label": "White Guide Sweden 2026 – Fine Level",
+        "url": "https://www.enprimeurclub.com/restaurants/restaurang-creo-helsingborg"
+      },
+      {
+        "label": "Falstaff Restaurant & Bistro Guide Nordics 2026 – 89 points",
+        "url": "https://www.falstaff.com/en/restaurants/restaurang-creo"
+      },
+      {
+        "label": "Falstaff 'Top 5: Where to Eat in Helsingborg Right Now'",
+        "url": "https://www.falstaff.com/en/news/top-5-where-to-eat-in-helsingborg-right-now"
+      },
+      {
+        "label": "Google 4.5 from 381 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+      },
+      {
+        "label": "Tripadvisor 4.5 from 162 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-Helsingborg_Skane_County.html"
+      }
+    ],
+    "source_name": "White Guide Sweden 2026 (via En Primeur Club)",
+    "source_url": "https://www.enprimeurclub.com/restaurants/restaurang-creo-helsingborg"
+  },
+  {
+    "name": "NABO Matbar",
+    "street_address": "Drottninggatan 124",
+    "postal_code": "252 22",
+    "city": "Helsingborg",
+    "website": "https://nabomatbar.se/",
+    "phone": "+46 42 424 7401",
+    "lat": 56.0556099,
+    "lng": 12.685304,
+    "org_number": null,
+    "subtype": "restaurant",
+    "nomination_reason": "Wine-focused food bar listed at White Guide Very Fine Level 2026 and rated 86 Falstaff points.",
+    "signals": [
+      {
+        "label": "White Guide Sweden 2026 – Very Fine Level",
+        "url": "https://www.enprimeurclub.com/restaurants/nabo-matbar-helsingborg-restaurant"
+      },
+      {
+        "label": "Falstaff Restaurant & Bistro Guide Nordics 2026 – 86 points",
+        "url": "https://www.falstaff.com/en/restaurants/nabo-matbar-helsingborg"
+      }
+    ],
+    "source_name": "White Guide Sweden 2026 (via En Primeur Club)",
+    "source_url": "https://www.enprimeurclub.com/restaurants/nabo-matbar-helsingborg-restaurant"
+  },
+  {
+    "name": "Sofiero Slottsrestaurang",
+    "street_address": "Sofierovägen 131",
+    "postal_code": null,
+    "city": "Helsingborg",
+    "website": "https://www.sofieroslottsrestaurang.se/",
+    "phone": "+46 42 14 04 40",
+    "lat": 56.0839863,
+    "lng": 12.6593614,
+    "org_number": null,
+    "subtype": "restaurant",
+    "nomination_reason": "Seasonal restaurant at Sofiero Palace listed at White Guide Very Fine Level 2026 and rated 87 Falstaff points.",
+    "signals": [
+      {
+        "label": "White Guide Sweden 2026 – Very Fine Level",
+        "url": "https://www.enprimeurclub.com/restaurants/sofiero-slottsrestaurang-helsingborg"
+      },
+      {
+        "label": "Falstaff Restaurant & Bistro Guide Nordics 2026 – 87 points",
+        "url": "https://www.falstaff.com/en/restaurants/sofiero-slottsrestaurang"
+      },
+      {
+        "label": "Falstaff 'Top 5: Where to Eat in Helsingborg Right Now'",
+        "url": "https://www.falstaff.com/en/news/top-5-where-to-eat-in-helsingborg-right-now"
+      },
+      {
+        "label": "Recommended by Olive Magazine (2019)",
+        "url": "https://olivemagazine.com/travel/europe/scandinavia/10-of-the-best-places-to-eat-and-drink-in-northwest-skane"
+      },
+      {
+        "label": "Google 4.2 from 153 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+      }
+    ],
+    "source_name": "White Guide Sweden 2026 (via En Primeur Club)",
+    "source_url": "https://www.enprimeurclub.com/restaurants/sofiero-slottsrestaurang-helsingborg"
+  },
+  {
+    "name": "Pålsjö Krog",
+    "street_address": "Drottninggatan 151",
+    "postal_code": "254 33",
+    "city": "Helsingborg",
+    "website": "http://www.palsjokrog.se/",
+    "phone": "+46 42 14 97 30",
+    "lat": 56.0644002,
+    "lng": 12.678287,
+    "org_number": null,
+    "subtype": "restaurant",
+    "nomination_reason": "Seaside restaurant listed as White Guide Recommended 2026, rated 85 Falstaff points, with nearly 1,000 Google reviews averaging 4.4.",
+    "signals": [
+      {
+        "label": "White Guide Sweden 2026 – Recommended",
+        "url": "https://www.enprimeurclub.com/restaurants/p-lsj-krog-helsingborg"
+      },
+      {
+        "label": "Falstaff Restaurant & Bistro Guide Nordics 2026 – 85 points",
+        "url": "https://www.falstaff.com/en/restaurants/paalsjoe-krog"
+      },
+      {
+        "label": "Google 4.4 from 987 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+      },
+      {
+        "label": "Tripadvisor 4.4 from 211 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-Helsingborg_Skane_County.html"
+      }
+    ],
+    "source_name": "White Guide Sweden 2026 (via En Primeur Club)",
+    "source_url": "https://www.enprimeurclub.com/restaurants/p-lsj-krog-helsingborg"
+  },
+  {
+    "name": "Regio",
+    "street_address": "Drottninggatan 100",
+    "postal_code": "252 21",
+    "city": "Helsingborg",
+    "website": "https://regiohbg.se/",
+    "phone": "042 303 4981",
+    "lat": 56.0524207,
+    "lng": 12.6870092,
+    "org_number": null,
+    "subtype": "restaurant",
+    "nomination_reason": "Italian-inspired restaurant listed as White Guide Recommended 2026 with over 100 Tripadvisor reviews.",
+    "signals": [
+      {
+        "label": "White Guide Sweden 2026 – Recommended",
+        "url": "https://www.enprimeurclub.com/restaurants/regio-helsingborg"
+      },
+      {
+        "label": "Tripadvisor 4.0 from 103 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-Helsingborg_Skane_County.html"
+      }
+    ],
+    "source_name": "White Guide Sweden 2026 (via En Primeur Club)",
+    "source_url": "https://www.enprimeurclub.com/restaurants/regio-helsingborg"
+  },
+  {
+    "name": "Barrica Mat & Vinbar",
+    "street_address": "Kullagatan 47",
+    "postal_code": "252 20",
+    "city": "Helsingborg",
+    "website": "https://barricamatvin.se/",
+    "phone": "042-12 26 12",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "restaurant",
+    "nomination_reason": "Food and wine bar listed as White Guide Recommended 2026.",
+    "signals": [
+      {
+        "label": "White Guide Sweden 2026 – Recommended",
+        "url": "https://www.enprimeurclub.com/restaurants/barrica-mat-vinbar-helsingborg"
+      },
+      {
+        "label": "Listed with White Guide on Pearl",
+        "url": "https://joinpearl.co/restaurants/helsingborg"
+      }
+    ],
+    "source_name": "White Guide Sweden 2026 (via En Primeur Club)",
+    "source_url": "https://www.enprimeurclub.com/restaurants/barrica-mat-vinbar-helsingborg"
+  },
+  {
+    "name": "Bara Vara",
+    "street_address": "Fågelsångsgatan 2",
+    "postal_code": "252 20",
+    "city": "Helsingborg",
+    "website": "http://www.baravara.eu/",
+    "phone": "+46 42 24 52 52",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "restaurant",
+    "nomination_reason": "Restaurant rated 86 Falstaff points in the 2026 Nordics guide with over 400 Google reviews.",
+    "signals": [
+      {
+        "label": "Falstaff Restaurant & Bistro Guide Nordics 2026 – 86 points",
+        "url": "https://www.falstaff.com/nordics/restaurants/bara-vara"
+      },
+      {
+        "label": "Google 4.3 from 419 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+      },
+      {
+        "label": "Tripadvisor 4.0 from 125 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-Helsingborg_Skane_County.html"
+      }
+    ],
+    "source_name": "Falstaff Restaurant & Bistro Guide Nordics 2026",
+    "source_url": "https://www.falstaff.com/nordics/restaurants/bara-vara"
+  },
+  {
+    "name": "Brasserie Le Coq Rouge",
+    "street_address": "Bruksgatan 19",
+    "postal_code": "252 23",
+    "city": "Helsingborg",
+    "website": "https://www.lecoqrouge.se/",
+    "phone": "+46 42 449 90 00",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "restaurant",
+    "nomination_reason": "French brasserie listed in the Falstaff Nordics restaurant guide and rated 4.6 on both Google and Tripadvisor across hundreds of reviews.",
+    "signals": [
+      {
+        "label": "Listed in Falstaff Nordics restaurant guide",
+        "url": "https://www.falstaff.com/en/restaurants/brasserie-le-coq-rouge"
+      },
+      {
+        "label": "Google 4.6 from 458 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+      },
+      {
+        "label": "Tripadvisor 4.6 from 364 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-Helsingborg_Skane_County.html"
+      }
+    ],
+    "source_name": "Tripadvisor",
+    "source_url": "https://www.tripadvisor.com/Restaurants-g189836-Helsingborg_Skane_County.html"
+  },
+  {
+    "name": "KOL & Cocktails",
+    "street_address": "Södra Storgatan 11-13",
+    "postal_code": "252 23",
+    "city": "Helsingborg",
+    "website": "http://kolhelsingborg.se/",
+    "phone": "+46 42 400 40 60",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "restaurant",
+    "nomination_reason": "Charcoal-grill restaurant with about 1,400 Google reviews at 4.4 and 860+ Tripadvisor reviews at 4.4, also featured in travel guides.",
+    "signals": [
+      {
+        "label": "Google 4.4 from 1,379 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+      },
+      {
+        "label": "Tripadvisor 4.4 from 864 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-Helsingborg_Skane_County.html"
+      },
+      {
+        "label": "Featured in Strawberry Hotels '10 hot restaurants in Helsingborg'",
+        "url": "https://strawberryhotels.com/blog/travel-tips/10-hot-restaurants-in-helsingborg"
+      },
+      {
+        "label": "Featured in ArrivalGuides Helsingborg dining",
+        "url": "https://www.arrivalguides.com/en/Travelguide/FAMILJENHELSINGBORG/dining/smortaxen-131234"
+      }
+    ],
+    "source_name": "Wanderlog (Google ratings)",
+    "source_url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+  },
+  {
+    "name": "Olsons Skafferi",
+    "street_address": "Mariagatan 6",
+    "postal_code": "252 23",
+    "city": "Helsingborg",
+    "website": "http://www.olsonsskafferi.se/",
+    "phone": "+46 42 14 07 80",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "restaurant",
+    "nomination_reason": "Italian deli-restaurant at Mariatorget with about 1,600 Google reviews at 4.4 and 770+ Tripadvisor reviews.",
+    "signals": [
+      {
+        "label": "Google 4.4 from 1,586 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+      },
+      {
+        "label": "Tripadvisor 4.2 from 771 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-Helsingborg_Skane_County.html"
+      },
+      {
+        "label": "Featured in Strawberry Hotels '10 hot restaurants in Helsingborg'",
+        "url": "https://strawberryhotels.com/blog/travel-tips/10-hot-restaurants-in-helsingborg"
+      }
+    ],
+    "source_name": "Wanderlog (Google ratings)",
+    "source_url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+  },
+  {
+    "name": "Château Forêt",
+    "street_address": "Södra Storgatan 19",
+    "postal_code": "252 23",
+    "city": "Helsingborg",
+    "website": "http://chforet.se/",
+    "phone": "+46 42 12 90 35",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "restaurant",
+    "nomination_reason": "Restaurant rated 4.7 on Google and 4.6 on Tripadvisor across roughly 400 combined reviews.",
+    "signals": [
+      {
+        "label": "Google 4.7 from 217 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+      },
+      {
+        "label": "Tripadvisor 4.6 from 184 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-Helsingborg_Skane_County.html"
+      }
+    ],
+    "source_name": "Wanderlog (Google ratings)",
+    "source_url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+  },
+  {
+    "name": "Drottninggatan 35",
+    "street_address": "Drottninggatan 35",
+    "postal_code": "252 21",
+    "city": "Helsingborg",
+    "website": "http://drottninggatan35.se/",
+    "phone": "+46 42 14 15 57",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "restaurant",
+    "nomination_reason": "Dinner restaurant recommended by Olive Magazine and Strawberry Hotels, rated 4.4 on Google from 300+ reviews.",
+    "signals": [
+      {
+        "label": "Recommended by Olive Magazine (2019)",
+        "url": "https://olivemagazine.com/travel/europe/scandinavia/10-of-the-best-places-to-eat-and-drink-in-northwest-skane"
+      },
+      {
+        "label": "Featured in Strawberry Hotels '10 hot restaurants in Helsingborg'",
+        "url": "https://strawberryhotels.com/blog/travel-tips/10-hot-restaurants-in-helsingborg"
+      },
+      {
+        "label": "Google 4.4 from 304 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+      }
+    ],
+    "source_name": "Olive Magazine",
+    "source_url": "https://olivemagazine.com/travel/europe/scandinavia/10-of-the-best-places-to-eat-and-drink-in-northwest-skane"
+  },
+  {
+    "name": "Yoko",
+    "street_address": "Järnvägsgatan 3",
+    "postal_code": "252 24",
+    "city": "Helsingborg",
+    "website": "https://www.yokodinnerclub.se/",
+    "phone": "+46 42 495 11 10",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "restaurant",
+    "nomination_reason": "Asian dinner club shown first on Tripadvisor's Helsingborg restaurant listing with a 4.6 rating from 230+ reviews.",
+    "signals": [
+      {
+        "label": "Tripadvisor 4.6 from 231 reviews (first in featured listing)",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-Helsingborg_Skane_County.html"
+      },
+      {
+        "label": "Google 4.2 from 347 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+      }
+    ],
+    "source_name": "Tripadvisor",
+    "source_url": "https://www.tripadvisor.com/Restaurants-g189836-Helsingborg_Skane_County.html"
+  },
+  {
+    "name": "Madame Mustache",
+    "street_address": "Norra Storgatan 9",
+    "postal_code": "252 20",
+    "city": "Helsingborg",
+    "website": "http://madamemoustache.se/",
+    "phone": "+46 42 14 79 50",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "restaurant",
+    "nomination_reason": "Restaurant with over 900 Google reviews averaging 4.4.",
+    "signals": [
+      {
+        "label": "Google 4.4 from 933 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+      },
+      {
+        "label": "Tripadvisor 4.1 from 148 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-Helsingborg_Skane_County.html"
+      }
+    ],
+    "source_name": "Wanderlog (Google ratings)",
+    "source_url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+  },
+  {
+    "name": "Mommee's",
+    "street_address": "Södra Storgatan 28",
+    "postal_code": "252 23",
+    "city": "Helsingborg",
+    "website": "http://www.mommees.se/",
+    "phone": "+46 42 303 54 94",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "restaurant",
+    "nomination_reason": "Restaurant with a 4.8 Google rating from nearly 300 reviews.",
+    "signals": [
+      {
+        "label": "Google 4.8 from 283 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+      },
+      {
+        "label": "Listed on Pearl Helsingborg restaurants",
+        "url": "https://joinpearl.co/restaurants/helsingborg"
+      }
+    ],
+    "source_name": "Wanderlog (Google ratings)",
+    "source_url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+  },
+  {
+    "name": "Zushi",
+    "street_address": "Karlsgatan 1A",
+    "postal_code": "252 24",
+    "city": "Helsingborg",
+    "website": "https://helsingborg.zushi.se/",
+    "phone": "+46 42 449 90 89",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "restaurant",
+    "nomination_reason": "Sushi restaurant with 700+ Google reviews at 4.4 and a 4.5 Tripadvisor rating.",
+    "signals": [
+      {
+        "label": "Google 4.4 from 709 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+      },
+      {
+        "label": "Tripadvisor 4.5 from 170 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-Helsingborg_Skane_County.html"
+      }
+    ],
+    "source_name": "Wanderlog (Google ratings)",
+    "source_url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+  },
+  {
+    "name": "Koreana",
+    "street_address": "Bruksgatan 30",
+    "postal_code": "252 23",
+    "city": "Helsingborg",
+    "website": "http://www.koreana.se/",
+    "phone": "+46 42 18 28 43",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "restaurant",
+    "nomination_reason": "Korean restaurant with 600+ Google reviews and 230+ Tripadvisor reviews, both averaging 4.3.",
+    "signals": [
+      {
+        "label": "Google 4.3 from 618 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+      },
+      {
+        "label": "Tripadvisor 4.3 from 238 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-Helsingborg_Skane_County.html"
+      }
+    ],
+    "source_name": "Wanderlog (Google ratings)",
+    "source_url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+  },
+  {
+    "name": "Thai Corner",
+    "street_address": "Bruksgatan 32-34",
+    "postal_code": "252 24",
+    "city": "Helsingborg",
+    "website": "http://www.thaicorner.se/",
+    "phone": "+46 42 18 59 65",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "restaurant",
+    "nomination_reason": "Thai restaurant rated 4.4 on Google from nearly 500 reviews and featured in a Strawberry Hotels Helsingborg guide.",
+    "signals": [
+      {
+        "label": "Google 4.4 from 493 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+      },
+      {
+        "label": "Tripadvisor 4.1 from 120 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-Helsingborg_Skane_County.html"
+      },
+      {
+        "label": "Featured in Strawberry Hotels '10 hot restaurants in Helsingborg'",
+        "url": "https://strawberryhotels.com/blog/travel-tips/10-hot-restaurants-in-helsingborg"
+      }
+    ],
+    "source_name": "Wanderlog (Google ratings)",
+    "source_url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+  },
+  {
+    "name": "Brasseriet Helsingborg",
+    "street_address": "Redaregatan 50",
+    "postal_code": "252 36",
+    "city": "Helsingborg",
+    "website": "https://www.brasseriethelsingborg.se/",
+    "phone": "+46 42 442 55 00",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "restaurant",
+    "nomination_reason": "Oceanhamnen brasserie rated 4.5 on Tripadvisor and 4.2 on Google from nearly 300 reviews.",
+    "signals": [
+      {
+        "label": "Tripadvisor 4.5 from 168 reviews",
+        "url": "https://www.tripadvisor.com/Restaurants-g189836-Helsingborg_Skane_County.html"
+      },
+      {
+        "label": "Google 4.2 from 296 reviews (via Wanderlog)",
+        "url": "https://wanderlog.com/list/geoCategory/198949/where-to-eat-best-restaurants-in-helsingborg"
+      }
+    ],
+    "source_name": "Tripadvisor",
+    "source_url": "https://www.tripadvisor.com/Restaurants-g189836-Helsingborg_Skane_County.html"
+  }
+]

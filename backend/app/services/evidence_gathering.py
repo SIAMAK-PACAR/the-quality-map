@@ -6,7 +6,11 @@ from statistics import pstdev
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.models import DataSource, Review, Verification
+from datetime import datetime, time, timezone
+
+from app.models import DataSource, Inspection, Review, Verification
+from app.models.curation import VisitType
+from app.quality.checklists import CHECKLISTS, answer_value
 from app.models.enums import PQIDimension, ReviewStatus, SourceKind, VerificationStatus, VerificationType
 from app.quality.types import EvidenceItem
 
@@ -59,4 +63,21 @@ def gather_evidence(db: Session, place_id: uuid.UUID) -> list[EvidenceItem]:
         items.append(EvidenceItem(source_id="derived:verifications", source_kind=SourceKind.official_registry,
                                   reliability=0.9, observed_at=latest, dimension=PQIDimension.trust_verification,
                                   value=100 * len(verified_types) / len(TRUST_TYPES)))
+    # On-site / mystery inspections: one evidence item per dimension per visit (assessor never scores customers' satisfaction)
+    for insp in db.scalars(select(Inspection).where(Inspection.place_id == place_id)).all():
+        checklist = CHECKLISTS.get(insp.list_key)
+        if checklist is None:
+            continue
+        per_dim: dict[PQIDimension, list[float]] = defaultdict(list)
+        for item_id, item in checklist.items().items():
+            v = answer_value(item, (insp.answers or {}).get(item_id))
+            if v is not None:
+                per_dim[item.dimension].append(v)
+        observed = datetime.combine(insp.visited_at, time(12), tzinfo=timezone.utc)
+        rel = 0.9 if insp.visit_type is VisitType.mystery else 0.8
+        for dim, vals in per_dim.items():
+            if len(vals) >= 2:  # a single answer is too thin to stand for a whole dimension
+                items.append(EvidenceItem(source_id=f"inspection:{insp.id}:{dim.value}",
+                                          source_kind=SourceKind.platform_verified, reliability=rel,
+                                          observed_at=observed, dimension=dim, value=sum(vals) / len(vals)))
     return items

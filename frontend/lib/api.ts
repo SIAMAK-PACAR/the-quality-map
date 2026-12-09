@@ -11,9 +11,19 @@ import type {
   AssessmentResult,
   AuditEntry,
   AuthResponse,
+  BestList,
+  CandidateIn,
+  CandidateOut,
+  CandidateStatus,
   Category,
+  Checklist,
   ClaimResult,
-  Dimension,
+  FeedbackLink,
+  FeedbackTarget,
+  Inspection,
+  InspectionIn,
+  InspectionResult,
+  ListSummary,
   Methodology,
   PassportItem,
   PlaceDetail,
@@ -24,6 +34,7 @@ import type {
   PublicVerification,
   Quality,
   Review,
+  ReviewIn,
   ReviewStatus,
   ScoreHistoryEntry,
   User,
@@ -187,6 +198,26 @@ export const api = {
   askAdvisor: (body: { question: string; locale: string; lat?: number; lng?: number }, signal?: AbortSignal) =>
     request<AdvisorAnswer>("/advisor/ask", { method: "POST", body, signal }),
 
+  /* ---------------- Bästa i Helsingborg ---------------- */
+
+  lists: (init?: Pick<RequestOptions, "cache" | "next" | "signal">) =>
+    request<ListSummary[]>("/lists", { ...init, auth: false }),
+
+  /** Selected entries only; candidates are never public. `locale` controls the language of `highlights`. */
+  list: (key: string, locale?: string, init?: Pick<RequestOptions, "cache" | "next" | "signal">) =>
+    request<BestList>(`/lists/${encodeURIComponent(key)}`, { query: { locale }, ...init, auth: false }),
+
+  feedbackTarget: (token: string, signal?: AbortSignal) =>
+    request<FeedbackTarget>(`/feedback/${encodeURIComponent(token)}`, { signal, auth: false }),
+
+  /** Requires login. Stored as a visit-confirmed experience; still moderated before publishing. */
+  submitFeedback: (token: string, body: ReviewIn) =>
+    request<Review>(`/feedback/${encodeURIComponent(token)}`, { method: "POST", body }),
+
+  /** Staff only (assessor/admin). */
+  checklist: (listKey: string, signal?: AbortSignal) =>
+    request<Checklist>(`/checklists/${encodeURIComponent(listKey)}`, { signal }),
+
   /* ---------------- Auth & users ---------------- */
 
   register: (body: { email: string; password: string; display_name: string }) =>
@@ -197,15 +228,7 @@ export const api = {
 
   me: (signal?: AbortSignal) => request<User>("/auth/me", { signal }),
 
-  submitReview: (
-    placeId: string,
-    body: {
-      rating: number;
-      dimension_ratings?: Partial<Record<Dimension, number>>;
-      body: string;
-      experience_date?: string;
-    },
-  ) => request<Review>(`/places/${encodeURIComponent(placeId)}/reviews`, { method: "POST", body }),
+  submitReview: (placeId: string, body: ReviewIn) => request<Review>(`/places/${encodeURIComponent(placeId)}/reviews`, { method: "POST", body }),
 
   claimPlace: (placeId: string, body: { role_title: string }) =>
     request<ClaimResult>(`/places/${encodeURIComponent(placeId)}/claim`, { method: "POST", body }),
@@ -253,6 +276,18 @@ export const api = {
       }),
     runAssessment: (placeId: string) =>
       request<AssessmentResult>(`/admin/places/${encodeURIComponent(placeId)}/assessments`, { method: "POST" }),
+    candidates: (listKey: string, signal?: AbortSignal) =>
+      request<CandidateOut[]>(`/admin/lists/${encodeURIComponent(listKey)}/candidates`, { signal }),
+    addCandidate: (listKey: string, body: CandidateIn) =>
+      request<CandidateOut>(`/admin/lists/${encodeURIComponent(listKey)}/candidates`, { method: "POST", body }),
+    setCandidateStatus: (entryId: string, status: CandidateStatus) =>
+      request<CandidateOut>(`/admin/candidates/${encodeURIComponent(entryId)}`, { method: "PATCH", body: { status } }),
+    createInspection: (placeId: string, body: InspectionIn) =>
+      request<InspectionResult>(`/admin/places/${encodeURIComponent(placeId)}/inspections`, { method: "POST", body }),
+    inspections: (placeId: string, signal?: AbortSignal) =>
+      request<Inspection[]>(`/admin/places/${encodeURIComponent(placeId)}/inspections`, { signal }),
+    feedbackLink: (placeId: string) =>
+      request<FeedbackLink>(`/admin/places/${encodeURIComponent(placeId)}/feedback-link`),
     auditLog: (limit: number, signal?: AbortSignal) =>
       request<AuditEntry[]>("/admin/audit-log", { query: { limit }, signal }),
   },
