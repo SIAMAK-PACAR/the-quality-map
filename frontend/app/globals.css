@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-paper text-ink antialiased font-sans;
+    font-feature-settings: "cv11", "ss01";
+  }
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 2px solid #A4552C;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  ::selection {
+    background: #F4E6DC;
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply text-[0.72rem] font-semibold uppercase tracking-[0.14em] text-ink-muted;
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+  .pressable {
+    transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1), background-color 150ms ease, color 150ms ease,
+      border-color 150ms ease, box-shadow 150ms ease;
+  }
+  .pressable:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+}
+
+/* MapLibre */
+.maplibregl-map {
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+.maplibregl-ctrl-attrib {
+  font-size: 11px;
+}
+.qm-marker {
+  width: 30px;
+  height: 30px;
+  border-radius: 9999px;
+  border: 2px solid #fff;
+  box-shadow: 0 1px 4px rgba(14, 26, 43, 0.35);
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition: transform 180ms cubic-bezier(0.23, 1, 0.32, 1), box-shadow 180ms ease;
+}
+.qm-marker[data-active="true"] {
+  transform: scale(1.22);
+  box-shadow: 0 0 0 3px rgba(164, 85, 44, 0.55), 0 4px 12px rgba(14, 26, 43, 0.35);
+  z-index: 2;
+}
+.qm-marker[data-tier="insufficient_evidence"] {
+  border-style: dashed;
+}
+.qm-marker-me {
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #A4552C;
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 6px rgba(164, 85, 44, 0.2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
