@@ -29,3 +29,13 @@ def test_import_is_idempotent_and_scoreless(db):
     assert import_osm(db, ELEMENTS)["updated"] == 2
     p = db.scalar(select(Place).where(Place.external_ref == "osm:node/1"))
     assert p.info_status is InfoStatus.public_source and p.is_published and p.passport is not None
+
+
+def test_subtype_and_car_wash():
+    from app.services.osm_import import parse_element
+    wash = parse_element({"type": "node", "id": 1, "lat": 56.05, "lon": 12.7,
+                          "tags": {"amenity": "car_wash", "name": "Tvätt AB"}})
+    assert wash["category"] == "automotive" and wash["subtype"] == "car_wash"
+    cafe = parse_element({"type": "node", "id": 2, "lat": 56.05, "lon": 12.7,
+                          "tags": {"amenity": "cafe", "name": "Fika"}})
+    assert cafe["category"] == "restaurants" and cafe["subtype"] == "cafe"

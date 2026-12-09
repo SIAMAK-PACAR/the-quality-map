@@ -70,6 +70,7 @@ export interface PlaceSummary {
   name: string;
   slug: string;
   category_slug: string;
+  subtype?: string | null;
   city: string;
   street_address: string | null;
   lat: number | null;

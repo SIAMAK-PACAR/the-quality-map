@@ -24,7 +24,7 @@ OVERPASS_MIRRORS = (
 # Helsingborg urban area (south, west, north, east)
 BBOX = (55.98, 12.64, 56.13, 12.82)
 FILTERS = {
-    "automotive": ['["shop"="car_repair"]', '["craft"="car_repair"]', '["shop"="tyres"]'],
+    "automotive": ['["shop"="car_repair"]', '["craft"="car_repair"]', '["shop"="tyres"]', '["amenity"="car_wash"]'],
     "beauty": ['["shop"="hairdresser"]', '["shop"="beauty"]'],
     "restaurants": ['["amenity"="restaurant"]', '["amenity"="cafe"]'],
     "hotels": ['["tourism"="hotel"]', '["tourism"="hostel"]', '["tourism"="guest_house"]', '["tourism"="motel"]'],
@@ -39,7 +39,8 @@ def build_query() -> str:
 
 
 def category_of(tags: dict) -> str | None:
-    if tags.get("shop") in ("car_repair", "tyres") or tags.get("craft") == "car_repair":
+    if tags.get("shop") in ("car_repair", "tyres") or tags.get("craft") == "car_repair" \
+            or tags.get("amenity") == "car_wash":
         return "automotive"
     if tags.get("shop") in ("hairdresser", "beauty"):
         return "beauty"
@@ -47,6 +48,18 @@ def category_of(tags: dict) -> str | None:
         return "restaurants"
     if tags.get("tourism") in ("hotel", "hostel", "guest_house", "motel"):
         return "hotels"
+    return None
+
+
+def subtype_of(tags: dict) -> str | None:
+    if tags.get("amenity") in ("restaurant", "cafe", "car_wash"):
+        return tags["amenity"]
+    if tags.get("shop") in ("car_repair", "tyres", "hairdresser", "beauty"):
+        return tags["shop"]
+    if tags.get("craft") == "car_repair":
+        return "car_repair"
+    if tags.get("tourism") in ("hotel", "hostel", "guest_house", "motel"):
+        return tags["tourism"]
     return None
 
 
@@ -65,7 +78,7 @@ def parse_element(el: dict) -> dict | None:
     return {
         "ref": f"osm:{el['type']}/{el['id']}",
         "url": f"https://www.openstreetmap.org/{el['type']}/{el['id']}",
-        "name": name[:300], "category": cat, "lat": lat, "lng": lng, "street": street,
+        "name": name[:300], "category": cat, "subtype": subtype_of(tags), "lat": lat, "lng": lng, "street": street,
         "postcode": tags.get("addr:postcode"), "city": tags.get("addr:city") or "Helsingborg",
         "phone": (tags.get("phone") or tags.get("contact:phone") or "")[:40] or None,
         "website": (website or "")[:500] or None,
@@ -117,6 +130,7 @@ def import_osm(db: Session, elements: list[dict] | None = None, client: httpx.Cl
             place.street_address, place.postal_code = rec["street"], rec["postcode"]
             place.phone, place.website = rec["phone"], rec["website"]
             place.notes_internal = rec["url"]
+        place.subtype = rec["subtype"]
         place.collected_at = now
         if rec["lat"] is not None and rec["lng"] is not None:
             place.location = f"SRID=4326;POINT({rec['lng']} {rec['lat']})"

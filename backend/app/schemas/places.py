@@ -25,6 +25,7 @@ class PlaceSummary(BaseModel):
     name: str
     slug: str
     category_slug: str
+    subtype: str | None = None
     city: str
     street_address: str | None
     lat: float | None
@@ -77,6 +78,7 @@ class PlaceDetail(PlaceSummary):
 class PlaceIn(BaseModel):
     name: str = Field(min_length=2, max_length=300)
     category_slug: str
+    subtype: str | None = Field(None, max_length=40)
     city: str = "Helsingborg"
     street_address: str | None = None
     postal_code: str | None = None
@@ -94,6 +96,7 @@ class PlaceIn(BaseModel):
 class PlacePatch(BaseModel):
     name: str | None = Field(None, min_length=2, max_length=300)
     category_slug: str | None = None
+    subtype: str | None = Field(None, max_length=40)
     city: str | None = None
     street_address: str | None = None
     postal_code: str | None = None

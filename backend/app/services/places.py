@@ -31,7 +31,7 @@ def summaries(db: Session, places: list[Place], distances: dict | None = None,
         s, c = pqi.get(p.id), conf.get(p.id)
         lat, lng = coords.get(p.id, (None, None))
         out.append(PlaceSummary(
-            id=p.id, name=p.name, slug=p.slug, category_slug=cats.get(p.category_id, ""), city=p.city,
+            id=p.id, name=p.name, slug=p.slug, category_slug=cats.get(p.category_id, ""), subtype=p.subtype, city=p.city,
             street_address=p.street_address, lat=lat, lng=lng, info_status=p.info_status,
             identity_verified=p.id in verified,
             pqi_score=s.score if s else None, pqi_tier=s.tier if s else PQITier_insufficient(),
