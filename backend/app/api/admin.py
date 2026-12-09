@@ -279,3 +279,15 @@ def audit_log(limit: int = Query(100, le=500), _: User = Depends(require_staff),
                       .order_by(AuditLog.created_at.desc()).limit(limit)).all()
     return [{"id": a.id, "actor_email": email, "action": a.action, "entity_type": a.entity_type,
              "entity_id": a.entity_id, "payload": a.payload, "created_at": a.created_at} for a, email in rows]
+
+
+@router.post("/import/osm")
+def import_from_osm(actor: User = Depends(require_staff), db: Session = Depends(get_db)) -> dict:
+    from app.services.osm_import import import_osm
+    try:
+        result = import_osm(db)
+    except Exception as exc:
+        raise HTTPException(502, f"OpenStreetMap import failed: {exc}")
+    db.add(AuditLog(actor_id=actor.id, action="import.osm", entity_type="data_source", entity_id=actor.id, payload=result))
+    db.commit()
+    return result

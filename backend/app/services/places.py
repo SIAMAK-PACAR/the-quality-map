@@ -75,7 +75,7 @@ def detail(db: Session, place: Place, include_published: bool = False) -> PlaceD
         **summary.model_dump(),
         description_i18n=place.description_i18n or {}, phone=place.phone, website=place.website,
         postal_code=place.postal_code, org_number=place.org_number, opening_hours=place.opening_hours,
-        source=SourceOut(name=src.name, url=src.url) if src else None,
+        source=SourceOut(name=src.name, url=(place.notes_internal if place.external_ref and place.notes_internal else src.url)) if src else None,
         collected_at=place.collected_at, last_verified_at=place.last_verified_at,
         services=services, quality=quality_out(db, place.id),
         verifications=[VerificationOut.model_validate(v) for v in verifs],

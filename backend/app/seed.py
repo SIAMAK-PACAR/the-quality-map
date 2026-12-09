@@ -4,6 +4,7 @@ Every imported business is marked `public_source` with its source URL, published
 scores only appear after real evidence is collected and an assessment runs.
 """
 import json
+import os
 import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -69,6 +70,13 @@ def main() -> None:
         added = import_places(db, cats, path) if path.exists() else 0
         db.commit()
         print(f"seed: {len(cats)} categories, {added} new places")
+        if os.getenv("QM_IMPORT_OSM_ON_START") == "1":
+            from app.services.osm_import import import_osm
+            try:
+                print("osm import:", import_osm(db))
+            except Exception as exc:  # never block startup on an external source
+                db.rollback()
+                print("osm import failed:", exc)
 
 
 if __name__ == "__main__":

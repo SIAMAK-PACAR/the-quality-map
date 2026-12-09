@@ -18,6 +18,7 @@ class Place(UUIDPk, Timestamps, Provenance, Base):
         UUID(as_uuid=True), ForeignKey("category.id", ondelete="RESTRICT"), index=True
     )
     org_number: Mapped[str | None] = mapped_column(String(32), index=True)  # e.g. Swedish org.nr
+    external_ref: Mapped[str | None] = mapped_column(String(100), unique=True)  # e.g. "osm:node/123"
     country_code: Mapped[str] = mapped_column(String(2), default="SE", index=True)
     city: Mapped[str] = mapped_column(String(120), index=True)
     street_address: Mapped[str | None] = mapped_column(String(300))
