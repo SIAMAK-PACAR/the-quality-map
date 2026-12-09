@@ -4,6 +4,7 @@ Every record keeps its OSM URL as source, is marked `public_source`, and gets NO
 Idempotent: matched on `external_ref` ("osm:node/123"); existing rows only get their public fields refreshed.
 """
 import logging
+import time
 from datetime import datetime, timezone
 
 import httpx
@@ -14,7 +15,12 @@ from app.models import Category, Place, QualityPassport
 from app.models.enums import InfoStatus, SourceKind
 
 log = logging.getLogger(__name__)
-OVERPASS = "https://overpass-api.de/api/interpreter"
+OVERPASS_MIRRORS = (
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter",
+    "https://overpass.private.coffee/api/interpreter",
+    "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+)
 # Helsingborg urban area (south, west, north, east)
 BBOX = (55.98, 12.64, 56.13, 12.82)
 FILTERS = {
@@ -66,13 +72,28 @@ def parse_element(el: dict) -> dict | None:
     }
 
 
+def fetch_elements(client: httpx.Client) -> list[dict]:
+    errors = []
+    for attempt in range(2):
+        for url in OVERPASS_MIRRORS:
+            try:
+                resp = client.post(url, data={"data": build_query()})
+                resp.raise_for_status()
+                data = resp.json()
+                if data.get("elements"):
+                    return data["elements"]
+                errors.append(f"{url}: empty")
+            except (httpx.HTTPError, ValueError) as exc:
+                errors.append(f"{url}: {exc.__class__.__name__}")
+        time.sleep(5 * (attempt + 1))
+    raise RuntimeError("all Overpass mirrors failed: " + "; ".join(errors[-4:]))
+
+
 def import_osm(db: Session, elements: list[dict] | None = None, client: httpx.Client | None = None) -> dict:
     from app.api.admin import get_or_create_source, slugify, unique_slug  # avoid import cycle
     if elements is None:
         client = client or httpx.Client(timeout=120, headers={"User-Agent": "TheQualityMap/1.0 (data import)"})
-        resp = client.post(OVERPASS, data={"data": build_query()})
-        resp.raise_for_status()
-        elements = resp.json().get("elements", [])
+        elements = fetch_elements(client)
     cats = {c.slug: c for c in db.scalars(select(Category))}
     src = get_or_create_source(db, "OpenStreetMap", "https://www.openstreetmap.org/copyright", SourceKind.public_web)
     now = datetime.now(timezone.utc)
