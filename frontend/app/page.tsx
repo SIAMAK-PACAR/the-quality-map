@@ -31,7 +31,7 @@ export default function Home() {
     const ctl = new AbortController();
     setPlaces(null); setError(null);
     api.searchPlaces({ q: submitted.q || undefined, category: submitted.category || undefined,
-      min_tier: submitted.minTier || undefined, limit: 200,
+      min_tier: submitted.minTier || undefined, limit: 500,
       ...(me ? { lat: me.lat, lng: me.lng, radius_m: NEAR_ME_RADIUS_M } : {}) }, ctl.signal)
       .then(setPlaces)
       .catch((e) => { if (!(e instanceof DOMException)) setError(e instanceof ApiError ? t("search.error") : t("common.error")); });

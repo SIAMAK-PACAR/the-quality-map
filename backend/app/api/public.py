@@ -70,7 +70,7 @@ def methodology(category: str | None = None, db: Session = Depends(get_db)) -> d
 def search_places(
     q: str | None = Query(None, max_length=200), category: str | None = None, min_tier: PQITier | None = None,
     lat: float | None = Query(None, ge=-90, le=90), lng: float | None = Query(None, ge=-180, le=180),
-    radius_m: int = Query(5000, ge=100, le=100_000), limit: int = Query(50, ge=1, le=200),
+    radius_m: int = Query(5000, ge=100, le=100_000), limit: int = Query(50, ge=1, le=500),
     offset: int = Query(0, ge=0), db: Session = Depends(get_db),
 ):
     stmt = place_query(q, category, min_tier).where(Place.is_published)
