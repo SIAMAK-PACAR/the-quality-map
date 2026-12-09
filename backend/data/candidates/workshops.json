@@ -1,0 +1,562 @@
+[
+  {
+    "name": "Speedy Bilservice Helsingborg",
+    "street_address": "Gåsebäcksvägen 12",
+    "postal_code": "252 27",
+    "city": "Helsingborg",
+    "website": "https://www.speedybilservice.se",
+    "phone": "042-13 25 50",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_repair",
+    "nomination_reason": "Helsingborg's most-reviewed workshop on Reco, rated 4.7/5 across more than 1,600 reviews and a Reco-recommended company 13 years in a row.",
+    "signals": [
+      {
+        "label": "Reco 4.7/5 from 1,613 reviews",
+        "url": "https://www.reco.se/speedy-bilservice-helsingborg"
+      },
+      {
+        "label": "Reco Recommended Company 13 years in a row",
+        "url": "https://www.reco.se/speedy-bilservice-helsingborg"
+      },
+      {
+        "label": "Reco verified company (review system access)",
+        "url": "https://www.reco.se/speedy-bilservice-helsingborg"
+      },
+      {
+        "label": "Part of the Speedy Bilservice chain",
+        "url": "https://www.reco.se/speedy-bilservice-helsingborg"
+      }
+    ],
+    "source_name": "Reco.se",
+    "source_url": "https://www.reco.se/speedy-bilservice-helsingborg"
+  },
+  {
+    "name": "Brooklands Helsingborg",
+    "street_address": "Florettgatan 14",
+    "postal_code": "254 67",
+    "city": "Helsingborg",
+    "website": "https://brooklands.nu",
+    "phone": "042-16 92 90",
+    "lat": null,
+    "lng": null,
+    "org_number": "556593-1861",
+    "subtype": "car_repair",
+    "nomination_reason": "Authorized Jaguar Land Rover workshop and Autoexperten workshop rated 4.8/5 on Reco from 374 reviews, operating since 2000.",
+    "signals": [
+      {
+        "label": "Authorized Jaguar Land Rover workshop",
+        "url": "https://www.reco.se/brooklands-helsingborg"
+      },
+      {
+        "label": "Autoexperten workshop (listed on Autoexperten workshop directory)",
+        "url": "https://www.autoexperten.se/verkstader/"
+      },
+      {
+        "label": "Däckpartner tyre workshop (Brooklands Däckservice)",
+        "url": "https://www.dackpartner.se/helsingborg"
+      },
+      {
+        "label": "Reco 4.8/5 from 374 reviews",
+        "url": "https://www.reco.se/brooklands-helsingborg"
+      },
+      {
+        "label": "Reco Recommended Company 10 years in a row (2016-2025)",
+        "url": "https://www.reco.se/brooklands-helsingborg"
+      },
+      {
+        "label": "Company registered 2000, status active",
+        "url": "https://www.allabolag.se/5565931861"
+      }
+    ],
+    "source_name": "Reco.se",
+    "source_url": "https://www.reco.se/brooklands-helsingborg"
+  },
+  {
+    "name": "Mekonomen Bilverkstad Råå",
+    "street_address": "Landskronavägen 33",
+    "postal_code": "252 32",
+    "city": "Helsingborg",
+    "website": "https://www.mekonomen.se",
+    "phone": "042-13 24 00",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_repair",
+    "nomination_reason": "Mekonomen chain workshop rated 4.6/5 on Reco from nearly 1,400 reviews, with a confirmed Reco company page.",
+    "signals": [
+      {
+        "label": "Reco 4.6/5 from 1,395 reviews",
+        "url": "https://www.reco.se/mekonomen-bilverkstad-raa"
+      },
+      {
+        "label": "Mekonomen Bilverkstad chain workshop",
+        "url": "https://www.reco.se/mekonomen-bilverkstad-raa"
+      },
+      {
+        "label": "Reco confirmed company page",
+        "url": "https://www.reco.se/mekonomen-bilverkstad-raa"
+      }
+    ],
+    "source_name": "Reco.se",
+    "source_url": "https://www.reco.se/mekonomen-bilverkstad-raa"
+  },
+  {
+    "name": "Däckbytarna (MECA Bilservice Helsingborg / Däckteam)",
+    "street_address": "Landskronavägen 26",
+    "postal_code": "252 32",
+    "city": "Helsingborg",
+    "website": "https://www.dackbytarna.se",
+    "phone": "042-26 35 00",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "tyres",
+    "nomination_reason": "Tyre and brake specialist in the Däckteam network since 2004, rated 4.8/5 on Reco and 4.8 on Kundernas from 131 aggregated reviews.",
+    "signals": [
+      {
+        "label": "Reco 4.8/5 from 104 reviews",
+        "url": "https://www.reco.se/dackbytarna"
+      },
+      {
+        "label": "Däckteam member since 2004",
+        "url": "https://www.reco.se/dackbytarna"
+      },
+      {
+        "label": "Kundernas aggregated 4.8 from 131 reviews (listed as MECA Bilservice Helsingborg)",
+        "url": "https://kundernas.se/bilverkstad/helsingborg"
+      }
+    ],
+    "source_name": "Reco.se",
+    "source_url": "https://www.reco.se/dackbytarna"
+  },
+  {
+    "name": "Jarls Bilservice AB - AD Bilverkstad",
+    "street_address": "Pilshultsvägen 16",
+    "postal_code": "254 50",
+    "city": "Helsingborg",
+    "website": null,
+    "phone": "042-21 38 30",
+    "lat": null,
+    "lng": null,
+    "org_number": "556603-7858",
+    "subtype": "car_repair",
+    "nomination_reason": "AD Bilverkstad-network workshop rated 4.7 on Kundernas from 192 aggregated reviews.",
+    "signals": [
+      {
+        "label": "Kundernas aggregated 4.7 from 192 reviews",
+        "url": "https://kundernas.se/bilverkstad/helsingborg"
+      },
+      {
+        "label": "Listed as AD Bilverkstad workshop under AD Butik Helsingborg",
+        "url": "https://adbildelar.se/butik-verkstad/ad-butik-helsingborg/verkstaeder/jarls-bilservice/"
+      },
+      {
+        "label": "Org. no. 556603-7858 (Merinfo listing)",
+        "url": "https://www.merinfo.se/foretag/Sten-Jarls-Bilservice-AB-5566037858/2k1viaq-gcyf"
+      }
+    ],
+    "source_name": "Kundernas.se",
+    "source_url": "https://kundernas.se/bilverkstad/helsingborg"
+  },
+  {
+    "name": "Adolfs Bilservice - AD Bilverkstad",
+    "street_address": "Kvarnstensgatan 9",
+    "postal_code": "252 27",
+    "city": "Helsingborg",
+    "website": null,
+    "phone": "042-14 47 31",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_repair",
+    "nomination_reason": "AD Bilverkstad workshop rated 4.8 on Kundernas from 145 aggregated reviews.",
+    "signals": [
+      {
+        "label": "Kundernas aggregated 4.8 from 145 reviews",
+        "url": "https://kundernas.se/bilverkstad/helsingborg"
+      },
+      {
+        "label": "Listed as AD Bilverkstad Adolfs Bilservice",
+        "url": "https://motorportalen.se/ad-bilverkstad-adolfs-bilservice-helsingborg/"
+      }
+    ],
+    "source_name": "Kundernas.se",
+    "source_url": "https://kundernas.se/bilverkstad/helsingborg"
+  },
+  {
+    "name": "Bil & Skadeservice Helsingborg",
+    "street_address": "Karbingatan 12",
+    "postal_code": "254 67",
+    "city": "Helsingborg",
+    "website": "https://www.biloskadeservice.se",
+    "phone": "010-33 33 429",
+    "lat": null,
+    "lng": null,
+    "org_number": "556558-1351",
+    "subtype": "car_repair",
+    "nomination_reason": "Body and paint repair shop stated to be an approved Tesla body shop, rated 4.8 on Kundernas from 300 aggregated reviews.",
+    "signals": [
+      {
+        "label": "Approved Tesla body shop (Helsingborg facility)",
+        "url": "https://www.biloskadeservice.se/vara-tjanster/platverkstad/tesla-bodyshop"
+      },
+      {
+        "label": "Kundernas aggregated 4.8 from 300 reviews",
+        "url": "https://kundernas.se/bilverkstad/helsingborg"
+      },
+      {
+        "label": "Reco 4.6/5 from 9 reviews",
+        "url": "https://www.reco.se/kategori/bilverkstad/helsingborg/1"
+      },
+      {
+        "label": "Body repair experience since 1976, in-house paint since 2004",
+        "url": "https://www.biloskadeservice.se/kontakt/helsingborg"
+      },
+      {
+        "label": "Org. no. 556558-1351 (Hitta listing)",
+        "url": "https://www.hitta.se/verksamhet/bil-och-skadeservice-helsingborg-ab-lnqbiovhi"
+      }
+    ],
+    "source_name": "Bil & Skadeservice (company site)",
+    "source_url": "https://www.biloskadeservice.se/kontakt/helsingborg"
+  },
+  {
+    "name": "Werksta Helsingborg Berga",
+    "street_address": "Pistolgatan 3",
+    "postal_code": "254 66",
+    "city": "Helsingborg",
+    "website": "https://www.werksta.se/bilverkstader/helsingborg-berga/",
+    "phone": "042-32 84 94",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_repair",
+    "nomination_reason": "Collision repair workshop with KBV (Kontrollerad Bilverkstad) status, a Länsförsäkringar supplier certificate and brand approvals for Tesla and Zeekr warranty repairs.",
+    "signals": [
+      {
+        "label": "KBV - Kontrollerad Bilverkstad",
+        "url": "https://www.werksta.se/bilverkstader/helsingborg-berga/"
+      },
+      {
+        "label": "Kvalitetssäkrad Skadeverkstad",
+        "url": "https://www.werksta.se/bilverkstader/helsingborg-berga/"
+      },
+      {
+        "label": "Länsförsäkringar supplier development certificate",
+        "url": "https://www.werksta.se/bilverkstader/helsingborg-berga/"
+      },
+      {
+        "label": "Brand-approved for Tesla, Zeekr, Ligier body-damage warranty repairs",
+        "url": "https://www.werksta.se/bilverkstader/helsingborg-berga/"
+      },
+      {
+        "label": "Werksta Sverige ISO 9001:2015 and ISO 14001:2015",
+        "url": "https://www.werksta.se/bilverkstader/helsingborg-berga/"
+      }
+    ],
+    "source_name": "Werksta.se",
+    "source_url": "https://www.werksta.se/bilverkstader/helsingborg-berga/"
+  },
+  {
+    "name": "Floretten Bilrikt & Verkstad (Floretten AB)",
+    "street_address": "Bergavägen 15",
+    "postal_code": "254 66",
+    "city": "Helsingborg",
+    "website": "https://florettenbilrikt.se",
+    "phone": "042-201661",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_repair",
+    "nomination_reason": "Service, collision and paint workshop displaying MRF and SFVF logos and a Kvalitetssäkrad Skadeverkstad standard, with 116 Google reviews shown via Trustindex.",
+    "signals": [
+      {
+        "label": "Displays MRF and SFVF logos on its website",
+        "url": "https://florettenbilrikt.se/"
+      },
+      {
+        "label": "Kvalitetssäkrad Skadeverkstad standard referenced",
+        "url": "https://florettenbilrikt.se/"
+      },
+      {
+        "label": "Trustindex widget: rated 'BRA' from 116 Google reviews",
+        "url": "https://florettenbilrikt.se/"
+      },
+      {
+        "label": "ADAS and LiDAR calibration offered",
+        "url": "https://florettenbilrikt.se/"
+      }
+    ],
+    "source_name": "Floretten AB (company site)",
+    "source_url": "https://florettenbilrikt.se/"
+  },
+  {
+    "name": "Euromaster Helsingborg Florettgatan",
+    "street_address": "Florettgatan 4",
+    "postal_code": "254 67",
+    "city": "Helsingborg",
+    "website": "https://www.euromaster.se/verkstad/skane/helsingborg/euromaster-helsingborg-florettgatan",
+    "phone": "042-15 15 12",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "tyres",
+    "nomination_reason": "Euromaster tyre and service centre rated 4.5/5 from 143 reviews, offering tyre hotel, wheel alignment and original service.",
+    "signals": [
+      {
+        "label": "Rated 4.5/5 from 143 reviews (Euromaster site)",
+        "url": "https://www.euromaster.se/verkstad/skane/helsingborg/euromaster-helsingborg-florettgatan"
+      },
+      {
+        "label": "Euromaster chain tyre centre",
+        "url": "https://www.euromaster.se/verkstad/skane/helsingborg/euromaster-helsingborg-florettgatan"
+      }
+    ],
+    "source_name": "Euromaster.se",
+    "source_url": "https://www.euromaster.se/verkstad/skane/helsingborg/euromaster-helsingborg-florettgatan"
+  },
+  {
+    "name": "Skånska Däck",
+    "street_address": "Gevärsgatan 14",
+    "postal_code": "254 66",
+    "city": "Helsingborg",
+    "website": "https://skanskadack.se",
+    "phone": "042-300 39 65",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "tyres",
+    "nomination_reason": "Independent family-owned tyre shop founded in 2010 that reports a 4.5/5 Google rating from over 200 reviews.",
+    "signals": [
+      {
+        "label": "Founded 2010 (over 16 years)",
+        "url": "https://skanskadack.se/om-oss"
+      },
+      {
+        "label": "Google 4.5/5 from 200+ reviews (as shown on company site)",
+        "url": "https://skanskadack.se/om-oss"
+      }
+    ],
+    "source_name": "Skånska Däck (company site)",
+    "source_url": "https://skanskadack.se/om-oss"
+  },
+  {
+    "name": "Mekonomen Bilverkstad Södra",
+    "street_address": "Kapplöpningsgatan 10",
+    "postal_code": "252 30",
+    "city": "Helsingborg",
+    "website": "https://www.mekonomen.se",
+    "phone": "042-21 02 19",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_repair",
+    "nomination_reason": "Mekonomen chain workshop rated 4.6/5 on Reco from 183 reviews and 4.7 on Kundernas from 60 aggregated reviews.",
+    "signals": [
+      {
+        "label": "Reco 4.6/5 from 183 reviews (profile unclaimed, Reco trust level low)",
+        "url": "https://www.reco.se/mekonomen-bilverkstad-sodra"
+      },
+      {
+        "label": "Kundernas aggregated 4.7 from 60 reviews",
+        "url": "https://kundernas.se/bilverkstad/helsingborg"
+      },
+      {
+        "label": "Mekonomen Bilverkstad chain workshop",
+        "url": "https://www.reco.se/mekonomen-bilverkstad-sodra"
+      }
+    ],
+    "source_name": "Reco.se",
+    "source_url": "https://www.reco.se/mekonomen-bilverkstad-sodra"
+  },
+  {
+    "name": "LM Bilverkstad",
+    "street_address": "Industrigatan 97",
+    "postal_code": null,
+    "city": "Helsingborg",
+    "website": null,
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_repair",
+    "nomination_reason": "Independent workshop rated 4.9 on Kundernas from 47 aggregated reviews.",
+    "signals": [
+      {
+        "label": "Kundernas aggregated 4.9 from 47 reviews",
+        "url": "https://kundernas.se/bilverkstad/helsingborg"
+      }
+    ],
+    "source_name": "Kundernas.se",
+    "source_url": "https://kundernas.se/bilverkstad/helsingborg"
+  },
+  {
+    "name": "Peter Ljungs Bilservice",
+    "street_address": "Transportgatan 2",
+    "postal_code": null,
+    "city": "Helsingborg",
+    "website": null,
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_repair",
+    "nomination_reason": "Independent workshop rated 4.9 on Kundernas from 36 aggregated reviews.",
+    "signals": [
+      {
+        "label": "Kundernas aggregated 4.9 from 36 reviews",
+        "url": "https://kundernas.se/bilverkstad/helsingborg"
+      }
+    ],
+    "source_name": "Kundernas.se",
+    "source_url": "https://kundernas.se/bilverkstad/helsingborg"
+  },
+  {
+    "name": "Volt Nord Bilservice",
+    "street_address": "Andesitgatan 15",
+    "postal_code": null,
+    "city": "Helsingborg",
+    "website": null,
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_repair",
+    "nomination_reason": "Workshop rated 4.7 on Kundernas from 29 aggregated reviews.",
+    "signals": [
+      {
+        "label": "Kundernas aggregated 4.7 from 29 reviews",
+        "url": "https://kundernas.se/bilverkstad/helsingborg"
+      }
+    ],
+    "source_name": "Kundernas.se",
+    "source_url": "https://kundernas.se/bilverkstad/helsingborg"
+  },
+  {
+    "name": "MN Berga Bilservice (MECA Bilservice Helsingborg)",
+    "street_address": "Gevärsgatan 15",
+    "postal_code": null,
+    "city": "Helsingborg",
+    "website": null,
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_repair",
+    "nomination_reason": "MECA-branded workshop rated 4.8 on Kundernas from 26 aggregated reviews.",
+    "signals": [
+      {
+        "label": "Kundernas aggregated 4.8 from 26 reviews",
+        "url": "https://kundernas.se/bilverkstad/helsingborg"
+      },
+      {
+        "label": "MECA Bilservice branding in listing name",
+        "url": "https://kundernas.se/bilverkstad/helsingborg"
+      }
+    ],
+    "source_name": "Kundernas.se",
+    "source_url": "https://kundernas.se/bilverkstad/helsingborg"
+  },
+  {
+    "name": "Bildeve Helsingborg",
+    "street_address": "Bergavägen 4",
+    "postal_code": null,
+    "city": "Helsingborg",
+    "website": null,
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_repair",
+    "nomination_reason": "Brand-authorized service workshop for Volvo, Polestar, Renault, Dacia, Lynk & Co and Fiat.",
+    "signals": [
+      {
+        "label": "Authorized service: Volvo, Polestar, Renault, Dacia, Lynk & Co, Fiat",
+        "url": "https://www.bilverkstad.se/helsingborg"
+      }
+    ],
+    "source_name": "Bilverkstad.se",
+    "source_url": "https://www.bilverkstad.se/helsingborg"
+  },
+  {
+    "name": "Förenade Bil Helsingborg (BMW)",
+    "street_address": null,
+    "postal_code": null,
+    "city": "Helsingborg",
+    "website": "https://forenadebil.se",
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_repair",
+    "nomination_reason": "BMW dealer in Helsingborg offering BMW service and repair, listed by BMW Sweden as a Helsingborg retailer.",
+    "signals": [
+      {
+        "label": "BMW Service & Reparation at Helsingborg location",
+        "url": "https://forenadebil.se/vara-anlaggningar/"
+      },
+      {
+        "label": "Listed by BMW Sweden as BMW retailer in Helsingborg",
+        "url": "https://www.bmw.se/sv/avdelning/aterforsaljare/forenade-bil/helsingborg.html"
+      }
+    ],
+    "source_name": "Förenade Bil (company site)",
+    "source_url": "https://forenadebil.se/vara-anlaggningar/"
+  },
+  {
+    "name": "Porsche Center Helsingborg",
+    "street_address": "Dioritgatan 9",
+    "postal_code": null,
+    "city": "Helsingborg",
+    "website": "https://dealer.porsche.com/se/helsingborg/sv-SE",
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_repair",
+    "nomination_reason": "Official Porsche Center in Helsingborg operated within the Bilia group, the brand-authorized option for Porsche service.",
+    "signals": [
+      {
+        "label": "Listed as Bilia facility 'Porsche Center - Helsingborg'",
+        "url": "https://www.bilia.se/anlaggningar/helsingborg-porsche-center/"
+      },
+      {
+        "label": "Address Dioritgatan 9 per Hitta listing",
+        "url": "https://www.hitta.se/porsche+center+helsingborg/helsingborg/lpqzklquv"
+      }
+    ],
+    "source_name": "Bilia.se (search result)",
+    "source_url": "https://www.bilia.se/anlaggningar/helsingborg-porsche-center/"
+  },
+  {
+    "name": "Autohallen Group Sweden AB",
+    "street_address": "Florettgatan 6",
+    "postal_code": "254 67",
+    "city": "Helsingborg",
+    "website": "https://auto-hallen.se",
+    "phone": "042-500 19",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_repair",
+    "nomination_reason": "Car dealer with its own workshop, a Reco-verified company and Reco Recommended Company 2026, rated 4.1/5 from 138 reviews.",
+    "signals": [
+      {
+        "label": "Reco 4.1/5 from 138 reviews",
+        "url": "https://www.reco.se/autohallen-group-sweden-ab"
+      },
+      {
+        "label": "Reco verified company",
+        "url": "https://www.reco.se/autohallen-group-sweden-ab"
+      },
+      {
+        "label": "Reco Recommended Company 2026",
+        "url": "https://www.reco.se/autohallen-group-sweden-ab"
+      }
+    ],
+    "source_name": "Reco.se",
+    "source_url": "https://www.reco.se/autohallen-group-sweden-ab"
+  }
+]

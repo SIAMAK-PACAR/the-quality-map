@@ -1,0 +1,402 @@
+[
+  {
+    "name": "Hagströms Bilvårdscenter (Ditec Helsingborg / Bilvårdscenter Skåne)",
+    "street_address": "Florettgatan 24",
+    "postal_code": "254 67",
+    "city": "Helsingborg",
+    "website": "https://hagstromsbilvard.se",
+    "phone": "042-15 22 22",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "detailing",
+    "nomination_reason": "Ditec ceramic-coating centre in business since 2001, holding the Godkänd Bilvårdare approval and reporting a 4.8 Google rating.",
+    "signals": [
+      {
+        "label": "Listed as Ditec Helsingborg centre by Ditec Sverige",
+        "url": "https://ditec.se/centers/ditec-helsingborg"
+      },
+      {
+        "label": "Authorized Ditec center and 'Godkänd Bilvårdare' (company site)",
+        "url": "https://hagstromsbilvard.se/"
+      },
+      {
+        "label": "In business since 2001",
+        "url": "https://hagstromsbilvard.se/"
+      },
+      {
+        "label": "Google 4.8/5 (as shown on company site)",
+        "url": "https://hagstromsbilvard.se/"
+      },
+      {
+        "label": "Kundernas aggregated 4.7 from 41 reviews (Bilvårdscenter Skåne)",
+        "url": "https://kundernas.se/bilvard/helsingborg"
+      },
+      {
+        "label": "Reco 4.3/5 from 63 reviews (Ditec Bilvårdscenter Helsingborg)",
+        "url": "https://www.reco.se/ditec-bilvardscenter-helsingborg"
+      }
+    ],
+    "source_name": "Hagströms Bilvård (company site)",
+    "source_url": "https://hagstromsbilvard.se/"
+  },
+  {
+    "name": "MR Car Biltvätt",
+    "street_address": "Industrigatan 109",
+    "postal_code": null,
+    "city": "Helsingborg",
+    "website": null,
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_wash",
+    "nomination_reason": "Car wash rated 4.9 on Kundernas from 178 aggregated reviews, the highest-volume top-rated wash in the Helsingborg listing.",
+    "signals": [
+      {
+        "label": "Kundernas aggregated 4.9 from 178 reviews",
+        "url": "https://kundernas.se/biltvatt/helsingborg"
+      },
+      {
+        "label": "Listed among Helsingborg car washes",
+        "url": "https://maniwraps.com/biltvattar/helsingborg/"
+      }
+    ],
+    "source_name": "Kundernas.se",
+    "source_url": "https://kundernas.se/biltvatt/helsingborg"
+  },
+  {
+    "name": "X212 Rekond AB",
+    "street_address": "Bergavägen 9",
+    "postal_code": "254 66",
+    "city": "Helsingborg",
+    "website": null,
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "detailing",
+    "nomination_reason": "Reconditioning business rated 4.9 on Kundernas from 111 aggregated reviews.",
+    "signals": [
+      {
+        "label": "Kundernas aggregated 4.9 from 111 reviews",
+        "url": "https://kundernas.se/biltvatt/helsingborg"
+      },
+      {
+        "label": "Reco listing, 5.0 from 1 review",
+        "url": "https://www.reco.se/x212-rekond-ab"
+      }
+    ],
+    "source_name": "Kundernas.se",
+    "source_url": "https://kundernas.se/biltvatt/helsingborg"
+  },
+  {
+    "name": "Berga Rekond och Biltvätt AB",
+    "street_address": "Gevärsgatan 25",
+    "postal_code": "254 66",
+    "city": "Helsingborg",
+    "website": "https://bergarekond.se",
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": "559239-6021",
+    "subtype": "detailing",
+    "nomination_reason": "Reconditioning and car wash business rated 4.7 on Kundernas from 123 aggregated reviews, registered in 2020.",
+    "signals": [
+      {
+        "label": "Kundernas aggregated 4.7 from 123 reviews",
+        "url": "https://kundernas.se/bilvard/helsingborg"
+      },
+      {
+        "label": "Company registered 2020-01-30, status active",
+        "url": "https://www.allabolag.se/5592396021"
+      },
+      {
+        "label": "Listed among Helsingborg car washes",
+        "url": "https://maniwraps.com/biltvattar/helsingborg/"
+      }
+    ],
+    "source_name": "Kundernas.se",
+    "source_url": "https://kundernas.se/bilvard/helsingborg"
+  },
+  {
+    "name": "Car&Cut",
+    "street_address": "Industrigatan 97",
+    "postal_code": null,
+    "city": "Helsingborg",
+    "website": null,
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_wash",
+    "nomination_reason": "Car wash rated 4.8 on Kundernas from 82 aggregated reviews.",
+    "signals": [
+      {
+        "label": "Kundernas aggregated 4.8 from 82 reviews",
+        "url": "https://kundernas.se/biltvatt/helsingborg"
+      }
+    ],
+    "source_name": "Kundernas.se",
+    "source_url": "https://kundernas.se/biltvatt/helsingborg"
+  },
+  {
+    "name": "Nurbeg AB",
+    "street_address": "Bergavägen 15",
+    "postal_code": "254 66",
+    "city": "Helsingborg",
+    "website": "https://nurbeg.com",
+    "phone": "+46 42 30 30 220",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "detailing",
+    "nomination_reason": "PPF and wrap studio that lists XPEL Sweden as a partner and works with 3M, Avery Dennison and XPEL films, showing a 5.0 Google average.",
+    "signals": [
+      {
+        "label": "XPEL Sweden listed as partner",
+        "url": "https://nurbeg.com/foliering-ppf/"
+      },
+      {
+        "label": "Uses 3M, Avery Dennison, XPEL, ORAFOL, Hexis, KPMF films",
+        "url": "https://nurbeg.com/foliering-ppf/"
+      },
+      {
+        "label": "Google average 5.0 (Trustindex widget on company site)",
+        "url": "https://nurbeg.com/foliering-ppf/"
+      }
+    ],
+    "source_name": "Nurbeg (company site)",
+    "source_url": "https://nurbeg.com/foliering-ppf/"
+  },
+  {
+    "name": "Ceramic Pro Helsingborg",
+    "street_address": "Östra Sandgatan 6",
+    "postal_code": "252 27",
+    "city": "Helsingborg",
+    "website": null,
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "detailing",
+    "nomination_reason": "Listed by Ceramic Pro Sweden as its official Ceramic Pro center in Helsingborg.",
+    "signals": [
+      {
+        "label": "Official Ceramic Pro center (Ceramic Pro Sweden directory)",
+        "url": "https://www.ceramicpro.se/ceramic-pro-centers"
+      }
+    ],
+    "source_name": "Ceramicpro.se",
+    "source_url": "https://www.ceramicpro.se/ceramic-pro-centers"
+  },
+  {
+    "name": "Din Biltvätt",
+    "street_address": "Kvarnstensgatan 15",
+    "postal_code": null,
+    "city": "Helsingborg",
+    "website": null,
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_wash",
+    "nomination_reason": "Car wash with 110 aggregated reviews averaging 4.3 on Kundernas.",
+    "signals": [
+      {
+        "label": "Kundernas aggregated 4.3 from 110 reviews",
+        "url": "https://kundernas.se/biltvatt/helsingborg"
+      },
+      {
+        "label": "Listed among Helsingborg car washes",
+        "url": "https://maniwraps.com/biltvattar/helsingborg/"
+      }
+    ],
+    "source_name": "Kundernas.se",
+    "source_url": "https://kundernas.se/biltvatt/helsingborg"
+  },
+  {
+    "name": "ESS Bilvård & Tvätt",
+    "street_address": "Rännarbanan 16",
+    "postal_code": null,
+    "city": "Helsingborg",
+    "website": null,
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_wash",
+    "nomination_reason": "Car care and wash rated 4.4 on Kundernas from 59 aggregated reviews.",
+    "signals": [
+      {
+        "label": "Kundernas aggregated 4.4 from 59 reviews",
+        "url": "https://kundernas.se/biltvatt/helsingborg"
+      }
+    ],
+    "source_name": "Kundernas.se",
+    "source_url": "https://kundernas.se/biltvatt/helsingborg"
+  },
+  {
+    "name": "RestorFX Helsingborg / Bilvårdsexperten",
+    "street_address": "Andesitgatan 18",
+    "postal_code": null,
+    "city": "Helsingborg",
+    "website": "https://www.bilvardsexperten.com",
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "detailing",
+    "nomination_reason": "Paint restoration and car care business rated 4.6 on Kundernas from 35 aggregated reviews.",
+    "signals": [
+      {
+        "label": "Kundernas aggregated 4.6 from 35 reviews",
+        "url": "https://kundernas.se/bilvard/helsingborg"
+      },
+      {
+        "label": "RestorFX branding in listing name",
+        "url": "https://kundernas.se/bilvard/helsingborg"
+      }
+    ],
+    "source_name": "Kundernas.se",
+    "source_url": "https://kundernas.se/bilvard/helsingborg"
+  },
+  {
+    "name": "Glans Bilvård Helsingborg",
+    "street_address": "Kvarnstensgatan 19",
+    "postal_code": null,
+    "city": "Helsingborg",
+    "website": null,
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_wash",
+    "nomination_reason": "Car care business rated 5.0 on Kundernas from 20 aggregated reviews.",
+    "signals": [
+      {
+        "label": "Kundernas aggregated 5.0 from 20 reviews",
+        "url": "https://kundernas.se/biltvatt/helsingborg"
+      }
+    ],
+    "source_name": "Kundernas.se",
+    "source_url": "https://kundernas.se/biltvatt/helsingborg"
+  },
+  {
+    "name": "Crystal Clear - Biltvätt Helsingborg",
+    "street_address": "Florettgatan 5",
+    "postal_code": null,
+    "city": "Helsingborg",
+    "website": null,
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_wash",
+    "nomination_reason": "Car wash rated 4.7 on Kundernas from 16 aggregated reviews.",
+    "signals": [
+      {
+        "label": "Kundernas aggregated 4.7 from 16 reviews",
+        "url": "https://kundernas.se/biltvatt/helsingborg"
+      }
+    ],
+    "source_name": "Kundernas.se",
+    "source_url": "https://kundernas.se/biltvatt/helsingborg"
+  },
+  {
+    "name": "Rekond Center",
+    "street_address": "Kastellgatan 6A",
+    "postal_code": null,
+    "city": "Helsingborg",
+    "website": null,
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "detailing",
+    "nomination_reason": "Reconditioning business rated 4.8 on Kundernas from 13 aggregated reviews.",
+    "signals": [
+      {
+        "label": "Kundernas aggregated 4.8 from 13 reviews",
+        "url": "https://kundernas.se/biltvatt/helsingborg"
+      }
+    ],
+    "source_name": "Kundernas.se",
+    "source_url": "https://kundernas.se/biltvatt/helsingborg"
+  },
+  {
+    "name": "Glimra Biltvätt (Kullavägen)",
+    "street_address": "Kullavägen",
+    "postal_code": null,
+    "city": "Helsingborg",
+    "website": "https://glimra.se",
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_wash",
+    "nomination_reason": "Automatic car wash with 130 aggregated reviews averaging 4.0 on Kundernas.",
+    "signals": [
+      {
+        "label": "Kundernas aggregated 4.0 from 130 reviews",
+        "url": "https://kundernas.se/biltvatt/helsingborg"
+      },
+      {
+        "label": "Listed among Helsingborg car washes",
+        "url": "https://maniwraps.com/biltvattar/helsingborg/"
+      }
+    ],
+    "source_name": "Kundernas.se",
+    "source_url": "https://kundernas.se/biltvatt/helsingborg"
+  },
+  {
+    "name": "Autocare Biltvätt (Damer Auto Care AB)",
+    "street_address": "Andesitgatan 9G",
+    "postal_code": "254 68",
+    "city": "Helsingborg",
+    "website": "https://autocare-helsingborg.lovable.app/",
+    "phone": "040-22 28 86",
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_wash",
+    "nomination_reason": "Hand wash and reconditioning service rated 5.0 on Kundernas and reporting a 5.0 Google average from 9 reviews.",
+    "signals": [
+      {
+        "label": "Kundernas aggregated 5.0 from 7 reviews (listed at Volontärsgatan 4C)",
+        "url": "https://kundernas.se/biltvatt/helsingborg"
+      },
+      {
+        "label": "Google 5.0 from 9 reviews (as shown on company site)",
+        "url": "https://autocare-helsingborg.lovable.app/"
+      },
+      {
+        "label": "Listed among Helsingborg car washes (Andesitgatan 9G)",
+        "url": "https://maniwraps.com/biltvattar/helsingborg/"
+      }
+    ],
+    "source_name": "Autocare (company site)",
+    "source_url": "https://autocare-helsingborg.lovable.app/"
+  },
+  {
+    "name": "Mariabilhandtvätt",
+    "street_address": "Florettgatan 39",
+    "postal_code": null,
+    "city": "Helsingborg",
+    "website": null,
+    "phone": null,
+    "lat": null,
+    "lng": null,
+    "org_number": null,
+    "subtype": "car_wash",
+    "nomination_reason": "Hand car wash rated 4.3 on Kundernas from 18 aggregated reviews.",
+    "signals": [
+      {
+        "label": "Kundernas aggregated 4.3 from 18 reviews",
+        "url": "https://kundernas.se/biltvatt/helsingborg"
+      }
+    ],
+    "source_name": "Kundernas.se",
+    "source_url": "https://kundernas.se/biltvatt/helsingborg"
+  }
+]
